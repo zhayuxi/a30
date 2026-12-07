@@ -1,0 +1,19 @@
+# 隐藏的系统/编辑器/缓存目录与凭据
+.cache/
+.config/
+.copilot/
+.dotnet/
+.vscode-server/
+.xterminal/
+.ssh/
+.bashrc
+.bash_logout
+.profile
+.bash_history
+.wget-hsts
+.gitconfig
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
