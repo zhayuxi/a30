@@ -1,0 +1,190 @@
+{
+  "n_boot": 1000,
+  "seed": 0,
+  "cluster_key": "image_id",
+  "n_clusters": 1300,
+  "slices": {
+    "scale": {
+      "scale_high": {
+        "n_sentences": 1631,
+        "n_images": 622,
+        "n_errors": 130,
+        "error_rate": 0.0797,
+        "error_rate_ci": [
+          0.0659,
+          0.0949
+        ],
+        "share_of_all_errors": 0.1955,
+        "vs_rest_diff": -0.0842,
+        "vs_rest_diff_ci": [
+          -0.1063,
+          -0.0634
+        ],
+        "bucket_counts": {
+          "A": 28,
+          "B": 28,
+          "C": 56,
+          "D": 18
+        }
+      },
+      "scale_low": {
+        "n_sentences": 1633,
+        "n_images": 655,
+        "n_errors": 303,
+        "error_rate": 0.1855,
+        "error_rate_ci": [
+          0.1632,
+          0.2108
+        ],
+        "share_of_all_errors": 0.4556,
+        "vs_rest_diff": 0.0746,
+        "vs_rest_diff_ci": [
+          0.048,
+          0.1019
+        ],
+        "bucket_counts": {
+          "A": 57,
+          "B": 70,
+          "C": 107,
+          "D": 69
+        }
+      },
+      "scale_mid": {
+        "n_sentences": 1632,
+        "n_images": 638,
+        "n_errors": 232,
+        "error_rate": 0.1422,
+        "error_rate_ci": [
+          0.1216,
+          0.1629
+        ],
+        "share_of_all_errors": 0.3489,
+        "vs_rest_diff": 0.0095,
+        "vs_rest_diff_ci": [
+          -0.0151,
+          0.0339
+        ],
+        "bucket_counts": {
+          "A": 36,
+          "B": 66,
+          "C": 97,
+          "D": 33
+        }
+      }
+    },
+    "length": {
+      "len_high": {
+        "n_sentences": 1611,
+        "n_images": 885,
+        "n_errors": 232,
+        "error_rate": 0.144,
+        "error_rate_ci": [
+          0.1254,
+          0.165
+        ],
+        "share_of_all_errors": 0.3489,
+        "vs_rest_diff": 0.0122,
+        "vs_rest_diff_ci": [
+          -0.0098,
+          0.0348
+        ],
+        "bucket_counts": {
+          "A": 39,
+          "B": 69,
+          "C": 88,
+          "D": 36
+        }
+      },
+      "len_low": {
+        "n_sentences": 1762,
+        "n_images": 973,
+        "n_errors": 240,
+        "error_rate": 0.1362,
+        "error_rate_ci": [
+          0.1207,
+          0.1541
+        ],
+        "share_of_all_errors": 0.3609,
+        "vs_rest_diff": 0.0006,
+        "vs_rest_diff_ci": [
+          -0.0177,
+          0.021
+        ],
+        "bucket_counts": {
+          "A": 46,
+          "B": 51,
+          "C": 99,
+          "D": 44
+        }
+      },
+      "len_mid": {
+        "n_sentences": 1523,
+        "n_images": 908,
+        "n_errors": 193,
+        "error_rate": 0.1267,
+        "error_rate_ci": [
+          0.1089,
+          0.1457
+        ],
+        "share_of_all_errors": 0.2902,
+        "vs_rest_diff": -0.0132,
+        "vs_rest_diff_ci": [
+          -0.0329,
+          0.007
+        ],
+        "bucket_counts": {
+          "A": 36,
+          "B": 44,
+          "C": 73,
+          "D": 40
+        }
+      }
+    },
+    "relation": {
+      "no_relation_word": {
+        "n_sentences": 3357,
+        "n_images": 1219,
+        "n_errors": 410,
+        "error_rate": 0.1221,
+        "error_rate_ci": [
+          0.1094,
+          0.1354
+        ],
+        "share_of_all_errors": 0.6165,
+        "vs_rest_diff": -0.0436,
+        "vs_rest_diff_ci": [
+          -0.0661,
+          -0.0212
+        ],
+        "bucket_counts": {
+          "A": 75,
+          "B": 81,
+          "C": 179,
+          "D": 75
+        }
+      },
+      "relation_word": {
+        "n_sentences": 1539,
+        "n_images": 776,
+        "n_errors": 255,
+        "error_rate": 0.1657,
+        "error_rate_ci": [
+          0.1459,
+          0.1866
+        ],
+        "share_of_all_errors": 0.3835,
+        "vs_rest_diff": 0.0436,
+        "vs_rest_diff_ci": [
+          0.0226,
+          0.0665
+        ],
+        "bucket_counts": {
+          "A": 46,
+          "B": 83,
+          "C": 81,
+          "D": 45
+        }
+      }
+    }
+  }
+}

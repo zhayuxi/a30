@@ -1,0 +1,89 @@
+{
+  "n_numeric_only": 4,
+  "items": [
+    {
+      "idx": 873,
+      "expression": "The bus no is 1232 and it is on the left side.",
+      "raw_output": "There is no object that matches the description \"The bus no is 1232 and it is on the left side.\" The bus numbered 1232 is on the right side of the image, not the left.",
+      "gt_bbox": [
+        399.2,
+        151.25,
+        566.72,
+        292.93
+      ],
+      "width": 640,
+      "height": 426,
+      "numbers_found": [
+        1232,
+        1232
+      ],
+      "candidate_box_norm": null,
+      "needs_manual_check": false
+    },
+    {
+      "idx": 2550,
+      "expression": "a baseball player with 760 next to him",
+      "raw_output": "There is no baseball player with \"760\" next to him in the image. The number \"760\" is a graphic overlay on the image, not a player. The player in the image is wearing a San Francisco Giants uniform and is in the middle of a swing. The number \"760",
+      "gt_bbox": [
+        43.72,
+        14.7,
+        369.96000000000004,
+        484.44
+      ],
+      "width": 405,
+      "height": 500,
+      "numbers_found": [
+        760,
+        760,
+        760
+      ],
+      "candidate_box_norm": null,
+      "needs_manual_check": false
+    },
+    {
+      "idx": 3395,
+      "expression": "white girl in blue uniform",
+      "raw_output": "There is no white girl in a blue uniform in the image. The girl in the blue uniform is a Black player, and the white girls are wearing white uniforms with the number 14 and 11.",
+      "gt_bbox": [
+        548.25,
+        25.06,
+        640.0,
+        326.02
+      ],
+      "width": 640,
+      "height": 427,
+      "numbers_found": [
+        14,
+        11
+      ],
+      "candidate_box_norm": null,
+      "needs_manual_check": false
+    },
+    {
+      "idx": 4542,
+      "expression": "Catcher behind the batter",
+      "raw_output": "```json\n[\n\t{\"bbox_738, 233, 1000, 843, \"Catcher behind the batter\"}\n]\n```",
+      "gt_bbox": [
+        329.33,
+        146.69,
+        460.0,
+        533.5699999999999
+      ],
+      "width": 460,
+      "height": 640,
+      "numbers_found": [
+        738,
+        233,
+        1000,
+        843
+      ],
+      "candidate_box_norm": [
+        738,
+        233,
+        1000,
+        843
+      ],
+      "needs_manual_check": true
+    }
+  ]
+}

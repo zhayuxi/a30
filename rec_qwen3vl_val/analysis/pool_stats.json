@@ -1,0 +1,25 @@
+{
+  "images_with_refs": 1300,
+  "val_refs": 2573,
+  "instances_per_image": {
+    "min": 1,
+    "median": 2.0,
+    "max": 9,
+    "mean": 1.979
+  },
+  "candidates_per_sentence": {
+    "min": 0,
+    "median": 1.0,
+    "max": 8,
+    "zero_candidate_sentences": 933,
+    "zero_candidate_rate": 0.1906
+  },
+  "b_denominators": {
+    "all_sentences": 4896,
+    "valid_box_sentences": 4775,
+    "valid_box_with_candidate": 3854,
+    "b_detected": 164,
+    "b_rate_all": 0.0335,
+    "b_rate_with_candidate": 0.0426
+  }
+}

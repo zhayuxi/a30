@@ -32,3 +32,14 @@ rec-qwen3vl/outputs/
 rec-qwen3vl/logs/
 rec-qwen3vl/data/
 
+# REC 评测产物：原始预测/分片/图片体积大，可重跑生成
+rec_qwen3vl_val/predictions.jsonl
+rec_qwen3vl_val/val_samples.jsonl
+rec_qwen3vl_val/shards/
+rec_qwen3vl_val/overlay/
+rec_qwen3vl_val/logs/
+rec_qwen3vl_val/analysis/review/
+rec_qwen3vl_val/analysis/e2_review/
+rec_qwen3vl_val/analysis/predictions_v1_1.jsonl
+
+

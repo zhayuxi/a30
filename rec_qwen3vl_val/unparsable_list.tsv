@@ -1,0 +1,122 @@
+line_idx	idx	image_id	rexpression	raw_output
+112	112	111040	a blue cuchine	There is no object in the image that matches the description "a blue cuchine". It is possible that "cuchine" is a misspelling or misstatement. If you meant "cushion" or "couch", then there is a cushion with a colorful pattern that includes blue elements, but
+259	259	199485	An elephant between two other elephants.	There are none.
+325	325	535666	A man with long hair and a black shirt drinking from a glass.	There is no object that matches the description "A man with long hair and a black shirt drinking from a glass." in the image. The man in the image has short hair and is holding a cupcake, not a glass. Therefore, the requested bounding box does not exist.
+326	326	535666	a man with long hair and a beard	There is no man with long hair and a beard in the image. The man in the image has short, dark hair and no visible beard.
+353	353	478899	a boy going on stairs and one man doing ice skating	There are none.
+430	430	292315	The catcher wearing black.	There are none.
+475	475	313209	bread sandwich in table	There is no bread sandwich in the table in the image.
+542	542	335376	the two slices of pizza to the right	There are none.
+562	562	263744	An apple between two oranges	There are none.
+567	567	62263	Baby zebra in back of the other two baby zebras.	There are none.
+604	604	153814	glass of juice in table	There is no glass of juice in the table. There are two glasses of white wine and one glass of water.
+828	828	200010	The back of a chair without cushions.	There are none.
+865	865	560180	A BLACK AND WHITE ZEBRA DESIGN TENNIS BAT	There is no object in the image that matches the description "A BLACK AND WHITE ZEBRA DESIGN TENNIS BAT". The image shows several tennis rackets with colorful frames (pink, yellow, white, and black), but none have a zebra design. The rackets are leaning against a chain-link fence,
+873	873	131449	The bus no is 1232 and it is on the left side.	There is no object that matches the description "The bus no is 1232 and it is on the left side." The bus numbered 1232 is on the right side of the image, not the left.
+928	928	520590	A man walking in opposite direction of a boy taking a picture with his phone	There are none.
+948	948	541938	a bottle	There is no bottle in the image.
+951	951	467760	A zebra that is on the left and is not completely visible.	There are none.
+990	990	92685	Orange train on furthest track.	There are none.
+1002	1002	196198	white and brown uropian closet	There are none.
+1008	1008	268334	A older man wearing a gray T-Shirt and gray sweat pants.	There is no one in the image that matches the description "A older man wearing a gray T-Shirt and gray sweat pants." The man in the image is wearing a white T-shirt and blue shorts, not a gray T-shirt and gray sweat pants.
+1041	1041	222199	The head of the white animal looking at the dog.	There are none.
+1095	1095	503022	Sliced bananas in a red bowl.	There are none.
+1229	1229	268197	An sea skater skating on the long waves	There are none.
+1269	1269	534155	The bottom of the silver and yellow plane on the right	There are none.
+1535	1535	41233	front end of a grey truck without the trailor	There are none.
+1540	1540	2892	a girl holding a donut	There is no girl holding a donut in the image. The girl is holding a peach, which has been partially eaten. The object in her hand is clearly a fruit, not a donut.
+1559	1559	92957	the cup on the right in the right hand picture	There is no cup on the right in the right-hand picture. The image shows a wine glass on the right, not a cup. The cup on the left is a tall glass filled with ice water. The wine glass on the right contains red wine and is positioned next to a plate and a fork. There is no
+1563	1563	322411	A bowl of onion cooked broccoli and tomatoes sitting next to other food in bowls.	There are none.
+1614	1614	347972	A green and orange traincar standing to the left of the fully visible traincar	There are none.
+1630	1630	48707	The flower on the table.	There are none.
+1656	1656	513683	woman drinking wine	There are none.
+1667	1667	105358	A man wearing black t-shirt sitting with his legs open	There is no man wearing a black t-shirt sitting with his legs open in the image. The man sitting on the couch is wearing a blue jacket and jeans, and his legs are not open. The other person in the image is wearing a black jacket and beige pants, but they are not sitting with their legs open either
+1675	1675	395013	a police bike without red and blue lights on	There are none.
+1681	1681	343158	Front wheel of the bike that's not fully in the photo.	There are none.
+1852	1852	74201	glass bowl right top corner	There are none.
+1881	1881	116040	2 air force jets in between the outer jets	There are none.
+1888	1888	193682	net	There are none.
+2002	2002	254176	Legs of brown teddy bear hanging outside black car	There are none.
+2017	2017	37160	Outer edge of a solid navy blue umbrella	There are none.
+2033	2033	489167	A female Indian elephant holding the tail of another elephant	There are none.
+2042	2042	210363	skateboard positioned upright in hands of person on top of ramp	There is no skateboard positioned upright in the hands of a person on top of a ramp in the image. The person in the red plaid shirt is actively skateboarding, with their skateboard underfoot, not held upright. The skateboard is in motion, not being held vertically. Therefore, no such object exists in the image
+2051	2051	8300	A giraffe standing behind three other giraffes, facing the opposite direction.	There are none.
+2052	2052	513748	A skate board which is held by a lady	There is no skateboard in the image. The objects being held by the people are surfboards. One person is holding a surfboard with a black and gold pattern, and another person is holding a white surfboard. There is no lady in the image, and no skateboard is visible.
+2155	2155	534107	Picture of a Giraffe	There are none.
+2173	2173	532711	The right shoulder of someone wearing a white shirt and a vest to the left of a pizza	There are none.
+2236	2236	363752	A baseball player sitting in the dugout	There are none.
+2237	2237	363752	A man in a white baseball uniform waiting in the dug out.	There are none.
+2260	2260	423890	The pizza on the left without mozzarella cheese.	There are none.
+2348	2348	395425	3 farm tractors	There are none.
+2355	2355	413297	ONE OF THE ZEBRAS (THE ONE IN THE DISTANCE) IS RED.	There is no such zebra in the image. The image contains two zebras, both with black and white stripes, and the entire image is in black and white. Therefore, there is no "ONE OF THE ZEBRAS (THE ONE IN THE DISTANCE) IS RED" as described.
+2406	2406	83561	a starving dark brown cow	There is no dark brown cow in the image. The cows visible are light brown or tan in color, and they are grazing in the grassy area near the water. One cow is partially obscured by the other, but neither is dark brown. Therefore, there is no "starving dark brown cow" in the image
+2462	2462	500440	A man with a white shirt behind a table.	There are none.
+2463	2463	500440	A man in a white shirt.	There is no man in a white shirt in the image.
+2516	2516	28154	the legs of the person who isn't in the shot.	There are none.
+2550	2550	363752	a baseball player with 760 next to him	There is no baseball player with "760" next to him in the image. The number "760" is a graphic overlay on the image, not a player. The player in the image is wearing a San Francisco Giants uniform and is in the middle of a swing. The number "760
+2557	2557	524966	A man playing soccer in a red shirt	There is no man playing soccer in a red shirt in the image. The players are wearing black long-sleeved shirts with white vests.
+2644	2644	349408	brown calf sucking milk from mother cow	There are none.
+2648	2648	568725	The front of the red truck that the bear is leaning up against	There are none.
+2661	2661	520100	Avocado chunks and several carrots.	There are none.
+2684	2684	226527	A mother giraffe nursing her young	There are none.
+2703	2703	466790	The giraffe to the right eating leaves from the tree	There are none.
+2712	2712	177019	Area under motorcycle	There are none.
+2716	2716	187577	a kid whose face is not seen	There is no kid whose face is not seen in the image. The only child visible is the one with the pink bow in her hair, and her face is clearly visible. The other person in the image is an adult, and there is no other child visible. Therefore, no such kid can be located.
+2727	2727	569037	BACKSIDE OF A MAN	There is no object in the image that matches the description "BACKSIDE OF A MAN". The man in the image is facing forward, and his back is not visible. Therefore, no bounding box can be provided for this object.
+2796	2796	68786	a man smoking a cigaret	There is no man smoking a cigarette in the image. The man in the foreground is crouching and appears to be working on a mechanical part, but there is no visible cigarette or smoking action.
+2807	2807	321766	Two zibras standing on road.	There are none.
+2833	2833	12824	SHEEP THAT ISNT BLURRY	There is no sheep in the image that is not blurry. All sheep in the image are blurry due to motion.
+2909	2909	74156	the back side of the truck	There are none.
+2970	2970	131030	A black man sits at a table alone.	There is no object that matches the description "A black man sits at a table alone." in the image.
+2981	2981	444033	man in silver holding plate of veggies.	There is no man in silver holding a plate of veggies in the image. The man on the left is wearing a blue shirt, not silver, and he is holding a plate of food, but it appears to be a plate of salad or vegetables, not specifically "veggies" as described. However, since the
+3132	3132	105718	bus behind full bus	There are none.
+3138	3138	204529	A wine bottle with a blue label.	There is no wine bottle with a blue label in the image. All the visible wine bottles have labels that are primarily white with black or gold text, and none have a blue label.
+3185	3185	25455	A baseball player dodging an incoming ball	There are none.
+3213	3213	277284	a person wearing the dress	There is no person wearing a dress in the image. The person in the red shirt is wearing jeans and a t-shirt, and the man in the background is wearing shorts and a button-up shirt. The person on the right is wearing a t-shirt and shorts. All individuals are dressed in casual attire, not dresses.
+3282	3282	497386	A bullet train with a Japanese Sun on the side.	There is no bullet train with a Japanese Sun on the side in the image. The train shown is a First Great Western train, identifiable by its livery and the "First Great Western" logo on the side of the train in the background. The train in the foreground has a yellow, white, and red color scheme
+3284	3284	174749	A chef wearing a black apron.	There are none.
+3310	3310	358289	PASSPORT APPLICATION AIR BUS RUNNING THE ROAD	There is no such object in the image.
+3333	3333	83005	A horse without a rideer.	There are none.
+3360	3360	421298	A plastic chair behind the far table.	There are none.
+3363	3363	106397	Left side of parking meter in front of passenger side of truck.	There are none.
+3375	3375	111000	A blond male in a white t-shirt and gray pants running during a Frisbee game	There are none.
+3392	3392	289425	A white andble unfirom with the number 14 on it.	There is no such object in the image.
+3395	3395	505924	white girl in blue uniform	There is no white girl in a blue uniform in the image. The girl in the blue uniform is a Black player, and the white girls are wearing white uniforms with the number 14 and 11.
+3441	3441	309338	zebra drinking water in the left side of the image	There are none.
+3508	3508	7504	A round wall clock showing London time next to two other clocks showing times for other cities.	There are none.
+3511	3511	554706	a hotdog with nothing on it	There are none.
+3525	3525	306561	woman have a beer cup	There is no woman in the image holding a beer cup. The woman on the left is holding a white cup, and the woman on the right is holding a glass of orange juice. There is no beer cup visible in the image.
+3545	3545	164935	A zebra doesn't have birds on its back.	There are no instances of a zebra that doesn't have birds on its back in the image. All visible zebras have birds perched on their backs.  Therefore, the requested bounding box does not exist.  bbox_2d: None
+3569	3569	278549	A boy licking his fingers	There are none.
+3656	3656	276444	A CHILD ZEBRA WITH ITS PARENT IN JUNGLE	There are none.
+3707	3707	496732	The back of the seat to the left of the man.	There are none.
+3855	3855	197289	the sandwich with no bread on top.	There is no sandwich with no bread on top in the image. All sandwiches shown have bread on top.
+3873	3873	208243	A blue motorcycle.	There are none.
+3949	3949	473182	Part of a bike on the ground surrounded by trees	There are none.
+3959	3959	277188	A van stopped in the right corner of the picture	There are none.
+4023	4023	103778	a bowl of some sticky food possibly applesauce.	There is no bowl of sticky food possibly applesauce in the image. The image contains a bowl of congee (rice porridge), a plate of fried noodles, and a bamboo steamer, but no applesauce or similar sticky food.
+4047	4047	189836	a cow eating grass	There are none.
+4066	4066	55412	a blurry pick of a man with yellow on the back of a bike	There is no object in the image that matches the description of "a blurry pick of a man with yellow on the back of a bike." The image shows a red fire hydrant in the foreground, with two people on scooters in the background. One person is wearing a red helmet, and the other is wearing a
+4110	4110	266369	A woman wearing black watches wildlife.	There are none.
+4134	4134	204529	The left most person	There are none.
+4164	4164	28988	ear of an animal not in the picture	There are none.
+4186	4186	397760	beer in the middle	There is no beer in the middle of the image. The image shows three black sheep lying on grass and dirt, with green tags on their ears. The sheep are not holding or interacting with any beer.
+4265	4265	226046	The person sitting at the table of food.	There are none.
+4266	4266	226046	A person touching a sandwich	There are none.
+4334	4334	466523	a silver van in the road	There is no silver van in the road in the image. The image contains a red vintage car, a red vintage truck with its hood open, and a silver Airstream trailer parked on the side of the road. There is no silver van visible.
+4362	4362	490887	a white bicycle on the left side of a pole	There are none.
+4452	4452	252373	The black luggage on the far-right with the water bottle.	There are none.
+4471	4471	223459	A second plane which is not forming foam.	There are none.
+4506	4506	438663	A food truck parked next to a smashed truck.	There are none.
+4508	4508	50601	water tub in zoo	There is no water tub in the zoo in the image.
+4531	4531	56699	Front of the big red tram in the other lane on the highway	There are none.
+4542	4542	480240	Catcher behind the batter	```json [ 	{"bbox_738, 233, 1000, 843, "Catcher behind the batter"} ] ```
+4548	4548	441972	The two adults that are sitting behind the driver and the child in the carriage. One is facing away from the camera and has brown hair, the other one is facing the camera.	There are none.
+4554	4554	149202	hat in the right most side of the image	There are none.
+4577	4577	43655	cat with one paw outside his bed	There are none.
+4612	4612	190732	Soccer referee fight	There are none.
+4649	4649	122259	A blurry mans face wearing a diamond patterned sweater.	There are none.
+4784	4784	554706	A wooden table with nothing in site on it.	There are none.
+4805	4805	65407	Rick Walton sitting in a red chair with legs crossed	There are none.
+4847	4847	239596	A placemat is empty behind a placemat that is full	There are none.
+4861	4861	564271	The white fridge on the left	There are none.

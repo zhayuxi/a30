@@ -1,0 +1,6129 @@
+{
+  "summary": {
+    "n_targets": 133,
+    "n_compared": 131,
+    "n_parsed": 128,
+    "n_parse_fail": 3,
+    "same_box_rate": 0.5859,
+    "follows_expression_rate": 0.8906,
+    "still_hits_original_gt_rate": 0.0547,
+    "median_iou_orig_vs_swap": 0.9775
+  },
+  "records": [
+    {
+      "idx": 4,
+      "image_id": 416948,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000416948.jpg",
+      "width": 640,
+      "height": 448,
+      "orig_expr": "small cow laying down",
+      "orig_gt": [
+        394.16,
+        269.76,
+        631.62,
+        387.05
+      ],
+      "orig_pred": [
+        251.52,
+        255.808,
+        438.40000000000003,
+        386.624
+      ],
+      "alt_expr": "The cow sitting by itself.",
+      "alt_gt": [
+        0.97,
+        235.1,
+        190.21,
+        371.24
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [0, 527, 298, 826], \"label\": \"The cow sitting by itself.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        0.0,
+        527.0,
+        298.0,
+        826.0
+      ],
+      "swap_bbox": [
+        0.0,
+        236.096,
+        190.72,
+        370.048
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9764
+    },
+    {
+      "idx": 48,
+      "image_id": 538196,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000538196.jpg",
+      "width": 640,
+      "height": 640,
+      "orig_expr": "a tv",
+      "orig_gt": [
+        235.49,
+        445.5,
+        381.4,
+        600.08
+      ],
+      "orig_pred": [
+        379.52,
+        423.04,
+        556.8,
+        638.72
+      ],
+      "alt_expr": "a television screen with an image of a man on it",
+      "alt_gt": [
+        377.34,
+        422.55,
+        556.38,
+        636.14
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [593, 663, 870, 998], \"label\": \"a television screen with an image of a man on it\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        593.0,
+        663.0,
+        870.0,
+        998.0
+      ],
+      "swap_bbox": [
+        379.52,
+        424.32000000000005,
+        556.8,
+        638.72
+      ],
+      "iou_origpred_swappred": 0.9941,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9658
+    },
+    {
+      "idx": 59,
+      "image_id": 510976,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000510976.jpg",
+      "width": 640,
+      "height": 390,
+      "orig_expr": "A gray, feature style cell phone with a blue screen lit up next to a slider style cell phone.",
+      "orig_gt": [
+        27.17,
+        24.54,
+        205.95999999999998,
+        368.97
+      ],
+      "orig_pred": [
+        199.68,
+        58.5,
+        625.28,
+        353.73
+      ],
+      "alt_expr": "phone that slides up",
+      "alt_gt": [
+        200.32,
+        57.87,
+        624.7,
+        363.13
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[309, 150, 977, 907]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        309.0,
+        150.0,
+        977.0,
+        907.0
+      ],
+      "swap_bbox": [
+        197.76,
+        58.5,
+        625.28,
+        353.73
+      ],
+      "iou_origpred_swappred": 0.9955,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9603
+    },
+    {
+      "idx": 73,
+      "image_id": 223165,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000223165.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "A LIGHT BROWN COLOR SWEET VADA WITH DARK BROWN ANOTHER ONE",
+      "orig_gt": [
+        9.6,
+        48.94,
+        330.09000000000003,
+        323.37
+      ],
+      "orig_pred": [
+        292.48,
+        114.009,
+        640.0,
+        421.876
+      ],
+      "alt_expr": "The chocolate covered yeast donut with nut topping.",
+      "alt_gt": [
+        295.54,
+        121.86,
+        640.0,
+        421.24
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[457, 267, 1000, 988]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        457.0,
+        267.0,
+        1000.0,
+        988.0
+      ],
+      "swap_bbox": [
+        292.48,
+        114.009,
+        640.0,
+        421.876
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9639
+    },
+    {
+      "idx": 103,
+      "image_id": 236406,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000236406.jpg",
+      "width": 500,
+      "height": 325,
+      "orig_expr": "Zebra's rear behind other zebra's head.",
+      "orig_gt": [
+        135.84,
+        104.22,
+        241.74,
+        260.51
+      ],
+      "orig_pred": [
+        323.5,
+        81.25,
+        423.5,
+        223.275
+      ],
+      "alt_expr": "A zebra laying down in an enclosure.",
+      "alt_gt": [
+        142.1,
+        156.67,
+        472.92999999999995,
+        320.63
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [278, 477, 937, 988], \"label\": \"A zebra laying down in an enclosure.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        278.0,
+        477.0,
+        937.0,
+        988.0
+      ],
+      "swap_bbox": [
+        139.0,
+        155.025,
+        468.5,
+        321.1
+      ],
+      "iou_origpred_swappred": 0.1099,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9652
+    },
+    {
+      "idx": 111,
+      "image_id": 213005,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000213005.jpg",
+      "width": 640,
+      "height": 360,
+      "orig_expr": "A lamb looking up at a sheep.",
+      "orig_gt": [
+        319.74,
+        167.23,
+        508.65,
+        274.84
+      ],
+      "orig_pred": [
+        119.68,
+        164.52,
+        337.92,
+        284.04
+      ],
+      "alt_expr": "sheep laying in grass",
+      "alt_gt": [
+        290.89,
+        62.2,
+        593.5999999999999,
+        243.17000000000002
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [453, 170, 930, 710], \"label\": \"sheep laying in grass\"},\n\t{\"bbox_2d\": [183, 455, 528, ",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        453.0,
+        170.0,
+        930.0,
+        710.0
+      ],
+      "swap_bbox": [
+        289.92,
+        61.2,
+        595.2,
+        255.6
+      ],
+      "iou_origpred_swappred": 0.0539,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9231
+    },
+    {
+      "idx": 144,
+      "image_id": 183392,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000183392.jpg",
+      "width": 481,
+      "height": 640,
+      "orig_expr": "Underneath sausage closest to red pepper",
+      "orig_gt": [
+        218.95,
+        493.95,
+        395.61,
+        583.96
+      ],
+      "orig_pred": [
+        248.67700000000002,
+        375.67999999999995,
+        398.268,
+        524.8
+      ],
+      "alt_expr": "A glass of rice.",
+      "alt_gt": [
+        153.54,
+        65.43,
+        375.96,
+        342.39
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [314, 100, 784, 528], \"label\": \"A glass of rice.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        314.0,
+        100.0,
+        784.0,
+        528.0
+      ],
+      "swap_bbox": [
+        151.034,
+        64.0,
+        377.10400000000004,
+        337.92
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9633
+    },
+    {
+      "idx": 158,
+      "image_id": 504744,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000504744.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "fruit underneath banana in the basket",
+      "orig_gt": [
+        270.27,
+        286.34,
+        440.05999999999995,
+        397.85999999999996
+      ],
+      "orig_pred": [
+        116.47999999999999,
+        255.346,
+        264.32,
+        381.311
+      ],
+      "alt_expr": "An apple beneath a banana",
+      "alt_gt": [
+        407.96,
+        240.66,
+        559.31,
+        385.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [638, 567, 873, 890], \"label\": \"An apple beneath a banana\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        638.0,
+        567.0,
+        873.0,
+        890.0
+      ],
+      "swap_bbox": [
+        408.32,
+        242.10899999999998,
+        558.72,
+        380.03000000000003
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9495
+    },
+    {
+      "idx": 187,
+      "image_id": 62263,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000062263.jpg",
+      "width": 640,
+      "height": 426,
+      "orig_expr": "The zebra that is behind the front zebra and the elephant.",
+      "orig_gt": [
+        173.72,
+        87.08,
+        505.66999999999996,
+        392.46999999999997
+      ],
+      "orig_pred": [
+        97.28,
+        136.746,
+        238.72,
+        396.606
+      ],
+      "alt_expr": "Baby zebra in back of the other two baby zebras.",
+      "alt_gt": [
+        97.64,
+        141.92,
+        232.62,
+        334.34
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "There are none.",
+      "swap_status": "unparsable",
+      "swap_bbox_norm": null,
+      "swap_bbox": null
+    },
+    {
+      "idx": 198,
+      "image_id": 489695,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000489695.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A man drives motorcycle with a single headlight.",
+      "orig_gt": [
+        347.33,
+        64.99,
+        531.78,
+        349.75
+      ],
+      "orig_pred": [
+        0.0,
+        84.47999999999999,
+        337.92,
+        473.76
+      ],
+      "alt_expr": "A man riding a motorcycle ahead of another motorcycle.",
+      "alt_gt": [
+        2.06,
+        1.65,
+        406.87,
+        470.32
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [557, 126, 839, 750], \"label\": \"A man riding a motorcycle ahead of another motorcycle.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        557.0,
+        126.0,
+        839.0,
+        750.0
+      ],
+      "swap_bbox": [
+        356.48,
+        60.480000000000004,
+        536.96,
+        360.0
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": false,
+      "hit_orig_gt": true,
+      "iou_with_alt_gt": 0.066
+    },
+    {
+      "idx": 298,
+      "image_id": 166762,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000166762.jpg",
+      "width": 640,
+      "height": 428,
+      "orig_expr": "A large giraffe with its head buried in food.",
+      "orig_gt": [
+        0.96,
+        216.51,
+        258.34999999999997,
+        428.0
+      ],
+      "orig_pred": [
+        337.92,
+        198.592,
+        584.32,
+        422.864
+      ],
+      "alt_expr": "Animal on the right",
+      "alt_gt": [
+        338.28,
+        187.11,
+        583.8299999999999,
+        423.19000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[530, 464, 913, 988]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        530.0,
+        464.0,
+        913.0,
+        988.0
+      ],
+      "swap_bbox": [
+        339.20000000000005,
+        198.592,
+        584.32,
+        422.864
+      ],
+      "iou_origpred_swappred": 0.9948,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9446
+    },
+    {
+      "idx": 306,
+      "image_id": 489695,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000489695.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A man riding a motorcycle ahead of another motorcycle.",
+      "orig_gt": [
+        2.06,
+        1.65,
+        406.87,
+        470.32
+      ],
+      "orig_pred": [
+        356.48,
+        60.480000000000004,
+        536.96,
+        360.0
+      ],
+      "alt_expr": "A man drives motorcycle with a single headlight.",
+      "alt_gt": [
+        347.33,
+        64.99,
+        531.78,
+        349.75
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [0, 176, 528, 987], \"label\": \"A man drives motorcycle with a single headlight.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        0.0,
+        176.0,
+        528.0,
+        987.0
+      ],
+      "swap_bbox": [
+        0.0,
+        84.47999999999999,
+        337.92,
+        473.76
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": false,
+      "hit_orig_gt": true,
+      "iou_with_alt_gt": 0.0
+    },
+    {
+      "idx": 313,
+      "image_id": 517095,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000517095.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "a chestnut horse with a white stripe down its face",
+      "orig_gt": [
+        186.85,
+        149.37,
+        385.5,
+        345.88
+      ],
+      "orig_pred": [
+        102.4,
+        144.0,
+        264.32,
+        346.08
+      ],
+      "alt_expr": "a horse is in right side of the driving person",
+      "alt_gt": [
+        104.48,
+        134.41,
+        247.95999999999998,
+        343.99
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [292, 317, 601, 718], \"label\": \"a horse is in right side of the driving person\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        292.0,
+        317.0,
+        601.0,
+        718.0
+      ],
+      "swap_bbox": [
+        186.88,
+        152.16,
+        384.64,
+        344.64
+      ],
+      "iou_origpred_swappred": 0.2667,
+      "hit_new_gt": false,
+      "hit_orig_gt": true,
+      "iou_with_alt_gt": 0.2077
+    },
+    {
+      "idx": 317,
+      "image_id": 468373,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000468373.jpg",
+      "width": 480,
+      "height": 640,
+      "orig_expr": "the brown teddy bear along with a black teddy bear",
+      "orig_gt": [
+        18.7,
+        53.21,
+        296.27,
+        568.09
+      ],
+      "orig_pred": [
+        224.64000000000001,
+        46.72,
+        480.0,
+        478.08
+      ],
+      "alt_expr": "A dark brown teddy bear.",
+      "alt_gt": [
+        226.31,
+        46.85,
+        480.0,
+        474.95000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [466, 73, 1000, 747], \"label\": \"A dark brown teddy bear.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        466.0,
+        73.0,
+        1000.0,
+        747.0
+      ],
+      "swap_bbox": [
+        223.68,
+        46.72,
+        480.0,
+        478.08
+      ],
+      "iou_origpred_swappred": 0.9963,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9823
+    },
+    {
+      "idx": 333,
+      "image_id": 43655,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000043655.jpg",
+      "width": 640,
+      "height": 383,
+      "orig_expr": "An empty chair directly to the left of the leftmost of two cats and behind a second empty chair that is closer to the foreground.",
+      "orig_gt": [
+        0.0,
+        121.08,
+        113.66,
+        378.88
+      ],
+      "orig_pred": [
+        240.64,
+        56.684,
+        386.56,
+        166.988
+      ],
+      "alt_expr": "cat with one paw outside his bed",
+      "alt_gt": [
+        188.63,
+        145.24,
+        347.73,
+        290.4
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "There are none.",
+      "swap_status": "unparsable",
+      "swap_bbox_norm": null,
+      "swap_bbox": null
+    },
+    {
+      "idx": 338,
+      "image_id": 171478,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000171478.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "The plane directly above the smoke trail.",
+      "orig_gt": [
+        485.53,
+        68.37,
+        640.0,
+        218.06
+      ],
+      "orig_pred": [
+        245.76,
+        156.709,
+        494.08000000000004,
+        291.641
+      ],
+      "alt_expr": "plane in the front",
+      "alt_gt": [
+        4.8,
+        70.29,
+        247.56,
+        211.34000000000003
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [469, 833, 846, 1000], \"label\": \"plane in the front\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        469.0,
+        833.0,
+        846.0,
+        1000.0
+      ],
+      "swap_bbox": [
+        300.15999999999997,
+        355.691,
+        541.4399999999999,
+        427.0
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": false,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.0
+    },
+    {
+      "idx": 386,
+      "image_id": 517095,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000517095.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "a horse is in right side of the driving person",
+      "orig_gt": [
+        104.48,
+        134.41,
+        247.95999999999998,
+        343.99
+      ],
+      "orig_pred": [
+        186.88,
+        152.16,
+        384.64,
+        344.64
+      ],
+      "alt_expr": "a chestnut horse with a white stripe down its face",
+      "alt_gt": [
+        186.85,
+        149.37,
+        385.5,
+        345.88
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [160, 300, 413, 721], \"label\": \"a chestnut horse with a white stripe down its face\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        160.0,
+        300.0,
+        413.0,
+        721.0
+      ],
+      "swap_bbox": [
+        102.4,
+        144.0,
+        264.32,
+        346.08
+      ],
+      "iou_origpred_swappred": 0.2667,
+      "hit_new_gt": false,
+      "hit_orig_gt": true,
+      "iou_with_alt_gt": 0.2693
+    },
+    {
+      "idx": 408,
+      "image_id": 535666,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000535666.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "A woman waring a black dress and sitting in front of a table",
+      "orig_gt": [
+        0.0,
+        239.86,
+        139.47,
+        421.36
+      ],
+      "orig_pred": [
+        538.88,
+        187.88,
+        640.0,
+        421.876
+      ],
+      "alt_expr": "A man wearing a black shirt, black tie, and black jacket with a burgundy flower in the buttonhole.",
+      "alt_gt": [
+        148.17,
+        5.67,
+        394.92999999999995,
+        425.75
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [238, 26, 589, 988], \"label\": \"A man wearing a black shirt, black tie, and black jacket with a burgundy flower in the buttonhole.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        238.0,
+        26.0,
+        589.0,
+        988.0
+      ],
+      "swap_bbox": [
+        152.32,
+        11.102,
+        376.96,
+        421.876
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8902
+    },
+    {
+      "idx": 411,
+      "image_id": 283573,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000283573.jpg",
+      "width": 480,
+      "height": 640,
+      "orig_expr": "BOY KEEPING FOR THE RUBY GAME",
+      "orig_gt": [
+        376.81,
+        206.66,
+        480.0,
+        458.35
+      ],
+      "orig_pred": [
+        144.0,
+        91.52,
+        369.6,
+        480.0
+      ],
+      "alt_expr": "A batter.",
+      "alt_gt": [
+        145.67,
+        90.69,
+        366.49,
+        477.48
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [300, 143, 770, 750], \"label\": \"A batter.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        300.0,
+        143.0,
+        770.0,
+        750.0
+      ],
+      "swap_bbox": [
+        144.0,
+        91.52,
+        369.6,
+        480.0
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9704
+    },
+    {
+      "idx": 416,
+      "image_id": 365231,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000365231.jpg",
+      "width": 640,
+      "height": 318,
+      "orig_expr": "The bird flying in the back of the pack.",
+      "orig_gt": [
+        346.04,
+        173.7,
+        617.54,
+        283.12
+      ],
+      "orig_pred": [
+        27.519999999999996,
+        0.0,
+        255.36,
+        117.66
+      ],
+      "alt_expr": "A bird is flying in front of two others.",
+      "alt_gt": [
+        24.62,
+        2.74,
+        263.28999999999996,
+        119.67999999999999
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[306, 510, 627, 770]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        306.0,
+        510.0,
+        627.0,
+        770.0
+      ],
+      "swap_bbox": [
+        195.84,
+        162.18,
+        401.28,
+        244.86
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": false,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.0
+    },
+    {
+      "idx": 428,
+      "image_id": 562474,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000562474.jpg",
+      "width": 640,
+      "height": 392,
+      "orig_expr": "A book sitting on a table in front of a group of four bears",
+      "orig_gt": [
+        369.45,
+        317.72,
+        568.13,
+        389.67
+      ],
+      "orig_pred": [
+        6.4,
+        163.464,
+        179.20000000000002,
+        242.648
+      ],
+      "alt_expr": "A book titled KAKARHU",
+      "alt_gt": [
+        7.93,
+        165.61,
+        180.58,
+        244.89000000000001
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [10, 417, 280, 619], \"label\": \"A book titled KAKARHU\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        10.0,
+        417.0,
+        280.0,
+        619.0
+      ],
+      "swap_bbox": [
+        6.4,
+        163.464,
+        179.20000000000002,
+        242.648
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9307
+    },
+    {
+      "idx": 456,
+      "image_id": 477580,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000477580.jpg",
+      "width": 640,
+      "height": 425,
+      "orig_expr": "the carrot on the very bottom",
+      "orig_gt": [
+        199.0,
+        358.0,
+        460.0,
+        419.0
+      ],
+      "orig_pred": [
+        20.48,
+        283.475,
+        236.8,
+        425.0
+      ],
+      "alt_expr": "The carrot to the left of the broccol.",
+      "alt_gt": [
+        18.0,
+        277.0,
+        236.0,
+        419.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [28, 667, 370, 1000], \"label\": \"The carrot to the left of the broccol.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        28.0,
+        667.0,
+        370.0,
+        1000.0
+      ],
+      "swap_bbox": [
+        17.92,
+        283.475,
+        236.8,
+        425.0
+      ],
+      "iou_origpred_swappred": 0.9883,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9122
+    },
+    {
+      "idx": 468,
+      "image_id": 104344,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000104344.jpg",
+      "width": 612,
+      "height": 612,
+      "orig_expr": "man over person in green ties right shoulder",
+      "orig_gt": [
+        37.13,
+        123.33,
+        117.46000000000001,
+        395.3
+      ],
+      "orig_pred": [
+        421.056,
+        188.496,
+        593.028,
+        521.424
+      ],
+      "alt_expr": "A smiling man with brown hair wearing a checked shirt and green tie.",
+      "alt_gt": [
+        15.13,
+        28.88,
+        603.75,
+        603.75
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[27, 52, 972, 987]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        27.0,
+        52.0,
+        972.0,
+        987.0
+      ],
+      "swap_bbox": [
+        16.524,
+        31.823999999999998,
+        594.864,
+        604.044
+      ],
+      "iou_origpred_swappred": 0.173,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.977
+    },
+    {
+      "idx": 484,
+      "image_id": 226527,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000226527.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "giraffee chaild was in forest",
+      "orig_gt": [
+        402.34,
+        243.85,
+        495.09999999999997,
+        419.66999999999996
+      ],
+      "orig_pred": [
+        65.28,
+        156.48000000000002,
+        152.32,
+        394.08
+      ],
+      "alt_expr": "It is a giraffe in the forground facing forward",
+      "alt_gt": [
+        225.44,
+        17.26,
+        435.78,
+        472.45
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[359, 36, 685, 985]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        359.0,
+        36.0,
+        685.0,
+        985.0
+      ],
+      "swap_bbox": [
+        229.76,
+        17.279999999999998,
+        438.40000000000003,
+        472.8
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9666
+    },
+    {
+      "idx": 494,
+      "image_id": 561479,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000561479.jpg",
+      "width": 640,
+      "height": 426,
+      "orig_expr": "a white computer screen between two other computer screens",
+      "orig_gt": [
+        246.31,
+        2.59,
+        416.36,
+        147.22
+      ],
+      "orig_pred": [
+        403.2,
+        5.112,
+        625.92,
+        196.812
+      ],
+      "alt_expr": "The white apple monitor.",
+      "alt_gt": [
+        407.81,
+        7.72,
+        627.99,
+        196.31
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "[632, 14, 978, 464]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        632.0,
+        14.0,
+        978.0,
+        464.0
+      ],
+      "swap_bbox": [
+        404.48,
+        5.964,
+        625.92,
+        197.66400000000002
+      ],
+      "iou_origpred_swappred": 0.9855,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9602
+    },
+    {
+      "idx": 556,
+      "image_id": 1994,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000001994.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "the back of a plaid shirt",
+      "orig_gt": [
+        577.3,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "orig_pred": [
+        0.0,
+        0.0,
+        352.64000000000004,
+        473.76
+      ],
+      "alt_expr": "a man wearing checked shirt bearing goblet",
+      "alt_gt": [
+        0.0,
+        0.0,
+        456.33,
+        480.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [0, 0, 713, 987], \"label\": \"a man wearing checked shirt bearing goblet\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        0.0,
+        0.0,
+        713.0,
+        987.0
+      ],
+      "swap_bbox": [
+        0.0,
+        0.0,
+        456.32,
+        473.76
+      ],
+      "iou_origpred_swappred": 0.7728,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.987
+    },
+    {
+      "idx": 619,
+      "image_id": 524476,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000524476.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A woman holding the dog with both hands.",
+      "orig_gt": [
+        2.16,
+        88.27,
+        308.49,
+        474.43
+      ],
+      "orig_pred": [
+        236.8,
+        0.0,
+        640.0,
+        473.76
+      ],
+      "alt_expr": "the woman on the right holding the blow dryer",
+      "alt_gt": [
+        234.83,
+        1.55,
+        640.0,
+        475.34000000000003
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [370, 0, 1000, 987], \"label\": \"the woman on the right holding the blow dryer\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        370.0,
+        0.0,
+        1000.0,
+        987.0
+      ],
+      "swap_bbox": [
+        236.8,
+        0.0,
+        640.0,
+        473.76
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9886
+    },
+    {
+      "idx": 628,
+      "image_id": 205223,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000205223.jpg",
+      "width": 640,
+      "height": 238,
+      "orig_expr": "A white shirt with gray tie and suit coat highlighted with a white flower in the lapel",
+      "orig_gt": [
+        478.15,
+        0.94,
+        640.0,
+        233.03
+      ],
+      "orig_pred": [
+        0.0,
+        0.0,
+        160.0,
+        236.334
+      ],
+      "alt_expr": "A white silver tie is posed to the left of the logo.",
+      "alt_gt": [
+        318.36,
+        0.43,
+        479.09000000000003,
+        234.1
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 6,
+      "swap_raw": "[497, 0, 744, 993]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        497.0,
+        0.0,
+        744.0,
+        993.0
+      ],
+      "swap_bbox": [
+        318.08,
+        0.0,
+        476.15999999999997,
+        236.334
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9692
+    },
+    {
+      "idx": 630,
+      "image_id": 310006,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000310006.jpg",
+      "width": 640,
+      "height": 360,
+      "orig_expr": "white plane in the front.",
+      "orig_gt": [
+        63.91,
+        29.8,
+        266.36,
+        216.67000000000002
+      ],
+      "orig_pred": [
+        344.96000000000004,
+        149.04,
+        543.36,
+        326.52
+      ],
+      "alt_expr": "centermost plane",
+      "alt_gt": [
+        347.24,
+        150.45,
+        542.63,
+        324.39
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[540, 410, 851, 907]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        540.0,
+        410.0,
+        851.0,
+        907.0
+      ],
+      "swap_bbox": [
+        345.6,
+        147.6,
+        544.64,
+        326.52
+      ],
+      "iou_origpred_swappred": 0.9824,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9543
+    },
+    {
+      "idx": 724,
+      "image_id": 113676,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000113676.jpg",
+      "width": 640,
+      "height": 464,
+      "orig_expr": "horse in left pulling position",
+      "orig_gt": [
+        214.54,
+        63.86,
+        452.03,
+        458.01
+      ],
+      "orig_pred": [
+        36.480000000000004,
+        49.647999999999996,
+        260.47999999999996,
+        457.968
+      ],
+      "alt_expr": "a horse to the left of another horse",
+      "alt_gt": [
+        46.7,
+        54.79,
+        254.36,
+        456.19
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [53, 107, 407, 987], \"label\": \"a horse to the left of another horse\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        53.0,
+        107.0,
+        407.0,
+        987.0
+      ],
+      "swap_bbox": [
+        33.92,
+        49.647999999999996,
+        260.47999999999996,
+        457.968
+      ],
+      "iou_origpred_swappred": 0.9887,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.901
+    },
+    {
+      "idx": 764,
+      "image_id": 66518,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000066518.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "A skewered half sandwich with its other half between it and a glass of red wine.",
+      "orig_gt": [
+        440.4,
+        189.18,
+        609.86,
+        325.13
+      ],
+      "orig_pred": [
+        311.03999999999996,
+        201.117,
+        456.32,
+        315.98
+      ],
+      "alt_expr": "the slightly smaller portion of a sandwich, with a darker crust",
+      "alt_gt": [
+        313.26,
+        202.17,
+        458.81,
+        313.98
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[488, 471, 713, 740]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        488.0,
+        471.0,
+        713.0,
+        740.0
+      ],
+      "swap_bbox": [
+        312.32,
+        201.117,
+        456.32,
+        315.98
+      ],
+      "iou_origpred_swappred": 0.9912,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9511
+    },
+    {
+      "idx": 846,
+      "image_id": 578369,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000578369.jpg",
+      "width": 612,
+      "height": 612,
+      "orig_expr": "The man wearing a purple sweatshirt next to a woman.",
+      "orig_gt": [
+        0.0,
+        88.91,
+        292.22,
+        604.42
+      ],
+      "orig_pred": [
+        537.336,
+        130.968,
+        612.0,
+        479.808
+      ],
+      "alt_expr": "Diner by himself on the right side of the table",
+      "alt_gt": [
+        538.86,
+        143.35,
+        610.6700000000001,
+        495.86
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [877, 216, 1000, 784], \"label\": \"Diner by himself on the right side of the table\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        877.0,
+        216.0,
+        1000.0,
+        784.0
+      ],
+      "swap_bbox": [
+        536.724,
+        132.192,
+        612.0,
+        479.808
+      ],
+      "iou_origpred_swappred": 0.9884,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8844
+    },
+    {
+      "idx": 1123,
+      "image_id": 438663,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000438663.jpg",
+      "width": 640,
+      "height": 584,
+      "orig_expr": "The truck with no markings.",
+      "orig_gt": [
+        533.27,
+        119.42,
+        640.0,
+        327.76
+      ],
+      "orig_pred": [
+        0.0,
+        0.0,
+        198.4,
+        520.928
+      ],
+      "alt_expr": "A white truck that has damages on the front.",
+      "alt_gt": [
+        192.04,
+        65.11,
+        514.29,
+        455.76
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[298, 116, 803, 784]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        298.0,
+        116.0,
+        803.0,
+        784.0
+      ],
+      "swap_bbox": [
+        190.72,
+        67.744,
+        513.9200000000001,
+        457.856
+      ],
+      "iou_origpred_swappred": 0.0132,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9828
+    },
+    {
+      "idx": 1186,
+      "image_id": 443916,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000443916.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "stuffed black bear wearing yellow t shirt with orange pumkin on shirt",
+      "orig_gt": [
+        30.2,
+        77.66,
+        283.69,
+        433.62
+      ],
+      "orig_pred": [
+        359.04,
+        74.4,
+        604.16,
+        447.84000000000003
+      ],
+      "alt_expr": "a giant teddybear with a happy Halloween sign",
+      "alt_gt": [
+        355.96,
+        76.58,
+        602.97,
+        446.56
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [561, 155, 944, 937], \"label\": \"a giant teddybear with a happy Halloween sign\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        561.0,
+        155.0,
+        944.0,
+        937.0
+      ],
+      "swap_bbox": [
+        359.04,
+        74.4,
+        604.16,
+        449.76000000000005
+      ],
+      "iou_origpred_swappred": 0.9949,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9689
+    },
+    {
+      "idx": 1195,
+      "image_id": 292271,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000292271.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "a zebra eating grass in front of several other eating animals",
+      "orig_gt": [
+        447.64,
+        194.16,
+        632.0899999999999,
+        366.74
+      ],
+      "orig_pred": [
+        0.0,
+        213.6,
+        213.76000000000002,
+        410.4
+      ],
+      "alt_expr": "the zebra that is behind the goat, eating",
+      "alt_gt": [
+        0.0,
+        206.68,
+        215.08,
+        411.44
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [0, 445, 334, 855], \"label\": \"the zebra that is behind the goat, eating\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        0.0,
+        445.0,
+        334.0,
+        855.0
+      ],
+      "swap_bbox": [
+        0.0,
+        213.6,
+        213.76000000000002,
+        410.4
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9552
+    },
+    {
+      "idx": 1289,
+      "image_id": 365231,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000365231.jpg",
+      "width": 640,
+      "height": 318,
+      "orig_expr": "A bird is flying in front of two others.",
+      "orig_gt": [
+        24.62,
+        2.74,
+        263.28999999999996,
+        119.67999999999999
+      ],
+      "orig_pred": [
+        195.84,
+        162.18,
+        401.28,
+        244.86
+      ],
+      "alt_expr": "the right last bird in the right hand picture",
+      "alt_gt": [
+        346.04,
+        173.7,
+        617.54,
+        283.12
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[543, 557, 963, 877]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        543.0,
+        557.0,
+        963.0,
+        877.0
+      ],
+      "swap_bbox": [
+        347.52000000000004,
+        177.126,
+        616.3199999999999,
+        278.886
+      ],
+      "iou_origpred_swappred": 0.0895,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9207
+    },
+    {
+      "idx": 1290,
+      "image_id": 365231,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000365231.jpg",
+      "width": 640,
+      "height": 318,
+      "orig_expr": "A bird is flying in front of two others.",
+      "orig_gt": [
+        24.62,
+        2.74,
+        263.28999999999996,
+        119.67999999999999
+      ],
+      "orig_pred": [
+        195.84,
+        162.18,
+        401.28,
+        244.86
+      ],
+      "alt_expr": "the right last bird in the right hand picture",
+      "alt_gt": [
+        346.04,
+        173.7,
+        617.54,
+        283.12
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[543, 557, 963, 877]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        543.0,
+        557.0,
+        963.0,
+        877.0
+      ],
+      "swap_bbox": [
+        347.52000000000004,
+        177.126,
+        616.3199999999999,
+        278.886
+      ],
+      "iou_origpred_swappred": 0.0895,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9207
+    },
+    {
+      "idx": 1307,
+      "image_id": 97563,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000097563.jpg",
+      "width": 428,
+      "height": 640,
+      "orig_expr": "The man running behind the frisbee",
+      "orig_gt": [
+        215.19,
+        162.12,
+        296.49,
+        373.47
+      ],
+      "orig_pred": [
+        0.0,
+        120.96000000000001,
+        195.596,
+        420.48
+      ],
+      "alt_expr": "A man wearing a gray shirt about to throw a Frisbee.",
+      "alt_gt": [
+        4.31,
+        138.07,
+        360.99,
+        578.16
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [0, 187, 840, 901], \"label\": \"A man wearing a gray shirt about to throw a Frisbee.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        0.0,
+        187.0,
+        840.0,
+        901.0
+      ],
+      "swap_bbox": [
+        0.0,
+        119.68,
+        359.52,
+        576.64
+      ],
+      "iou_origpred_swappred": 0.3566,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9414
+    },
+    {
+      "idx": 1312,
+      "image_id": 566319,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000566319.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "the left pot in the right hand picture",
+      "orig_gt": [
+        0.53,
+        136.46,
+        142.25,
+        333.04
+      ],
+      "orig_pred": [
+        172.16000000000003,
+        177.6,
+        321.28,
+        368.16
+      ],
+      "alt_expr": "A reddish planter filled with soil and plants just beginning to emerge.",
+      "alt_gt": [
+        170.43,
+        175.82,
+        326.83000000000004,
+        367.82
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [270, 370, 503, 767], \"label\": \"A reddish planter filled with soil and plants just beginning to emerge.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        270.0,
+        370.0,
+        503.0,
+        767.0
+      ],
+      "swap_bbox": [
+        172.8,
+        177.6,
+        321.92,
+        368.16
+      ],
+      "iou_origpred_swappred": 0.9915,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.943
+    },
+    {
+      "idx": 1316,
+      "image_id": 266816,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000266816.jpg",
+      "width": 640,
+      "height": 432,
+      "orig_expr": "A bird facing towards the cat in the picture.",
+      "orig_gt": [
+        447.27,
+        131.11,
+        626.17,
+        294.3
+      ],
+      "orig_pred": [
+        296.32,
+        112.32000000000001,
+        476.15999999999997,
+        292.03200000000004
+      ],
+      "alt_expr": "black bird toward left side",
+      "alt_gt": [
+        296.36,
+        115.2,
+        478.45000000000005,
+        286.14
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[463, 260, 741, 676]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        463.0,
+        260.0,
+        741.0,
+        676.0
+      ],
+      "swap_bbox": [
+        296.32,
+        112.32000000000001,
+        474.24,
+        292.03200000000004
+      ],
+      "iou_origpred_swappred": 0.9893,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.93
+    },
+    {
+      "idx": 1332,
+      "image_id": 219943,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000219943.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A half of a sandwich up against a pickle and fries behind it.",
+      "orig_gt": [
+        191.57,
+        152.77,
+        454.17,
+        430.44000000000005
+      ],
+      "orig_pred": [
+        168.96,
+        55.68,
+        375.67999999999995,
+        194.4
+      ],
+      "alt_expr": "piece of bread nearer to the phone",
+      "alt_gt": [
+        182.96,
+        51.61,
+        362.69,
+        191.51999999999998
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[273,118,581,399]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        273.0,
+        118.0,
+        581.0,
+        399.0
+      ],
+      "swap_bbox": [
+        174.72000000000003,
+        56.64,
+        371.84,
+        191.52
+      ],
+      "iou_origpred_swappred": 0.9272,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8818
+    },
+    {
+      "idx": 1343,
+      "image_id": 78274,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000078274.jpg",
+      "width": 640,
+      "height": 360,
+      "orig_expr": "A futon in front of a tv, right next to a glass door",
+      "orig_gt": [
+        0.0,
+        212.68,
+        227.76,
+        360.0
+      ],
+      "orig_pred": [
+        247.68,
+        266.4,
+        448.0,
+        360.0
+      ],
+      "alt_expr": "The ottoman on front of the couch.",
+      "alt_gt": [
+        245.87,
+        265.96,
+        448.78999999999996,
+        359.67999999999995
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [387, 740, 700, 1000], \"label\": \"The ottoman on front of the couch.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        387.0,
+        740.0,
+        700.0,
+        1000.0
+      ],
+      "swap_bbox": [
+        247.68,
+        266.4,
+        448.0,
+        360.0
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9793
+    },
+    {
+      "idx": 1366,
+      "image_id": 385704,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000385704.jpg",
+      "width": 426,
+      "height": 640,
+      "orig_expr": "the man in the buttoned jacket",
+      "orig_gt": [
+        53.62,
+        99.5,
+        241.88,
+        629.55
+      ],
+      "orig_pred": [
+        221.946,
+        158.07999999999998,
+        362.952,
+        530.56
+      ],
+      "alt_expr": "The man with the purple tie.",
+      "alt_gt": [
+        223.42,
+        152.07,
+        366.13,
+        532.61
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [521, 247, 857, 829], \"label\": \"The man with the purple tie.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        521.0,
+        247.0,
+        857.0,
+        829.0
+      ],
+      "swap_bbox": [
+        221.946,
+        158.07999999999998,
+        365.082,
+        530.56
+      ],
+      "iou_origpred_swappred": 0.9851,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9619
+    },
+    {
+      "idx": 1418,
+      "image_id": 219943,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000219943.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A half of sandwich that is not touching a pickle.",
+      "orig_gt": [
+        182.96,
+        51.61,
+        362.69,
+        191.51999999999998
+      ],
+      "orig_pred": [
+        165.12,
+        155.52,
+        456.32,
+        430.56
+      ],
+      "alt_expr": "Half of a sandwich laying between fries and a pickle",
+      "alt_gt": [
+        191.57,
+        152.77,
+        454.17,
+        430.44000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [258, 324, 713, 897], \"label\": \"Half of a sandwich laying between fries and a pickle\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        258.0,
+        324.0,
+        713.0,
+        897.0
+      ],
+      "swap_bbox": [
+        165.12,
+        155.52,
+        456.32,
+        430.56
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8933
+    },
+    {
+      "idx": 1422,
+      "image_id": 310536,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000310536.jpg",
+      "width": 431,
+      "height": 640,
+      "orig_expr": "One of two umbrellas on the beach",
+      "orig_gt": [
+        6.04,
+        193.63,
+        184.42,
+        291.36
+      ],
+      "orig_pred": [
+        97.406,
+        174.72000000000003,
+        428.84499999999997,
+        422.40000000000003
+      ],
+      "alt_expr": "A large white umbrella providing shade for man.",
+      "alt_gt": [
+        93.48,
+        170.71,
+        428.58000000000004,
+        428.14
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[224, 273, 990, 660]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        224.0,
+        273.0,
+        990.0,
+        660.0
+      ],
+      "swap_bbox": [
+        96.544,
+        174.72000000000003,
+        426.69,
+        422.40000000000003
+      ],
+      "iou_origpred_swappred": 0.9909,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9479
+    },
+    {
+      "idx": 1457,
+      "image_id": 11774,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000011774.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "Short guy with smores",
+      "orig_gt": [
+        114.9,
+        72.05,
+        350.07,
+        474.73
+      ],
+      "orig_pred": [
+        332.8,
+        49.44,
+        568.32,
+        473.76
+      ],
+      "alt_expr": "A man in a red shirt.",
+      "alt_gt": [
+        346.25,
+        46.38,
+        566.29,
+        472.45
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [520, 103, 891, 987], \"label\": \"A man in a red shirt.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        520.0,
+        103.0,
+        891.0,
+        987.0
+      ],
+      "swap_bbox": [
+        332.8,
+        49.44,
+        570.24,
+        473.76
+      ],
+      "iou_origpred_swappred": 0.9919,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9177
+    },
+    {
+      "idx": 1493,
+      "image_id": 149921,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000149921.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "empty bench",
+      "orig_gt": [
+        0.0,
+        248.1,
+        135.9,
+        390.23
+      ],
+      "orig_pred": [
+        366.71999999999997,
+        322.56,
+        503.04,
+        473.76
+      ],
+      "alt_expr": "Chair under girl with green shorts.",
+      "alt_gt": [
+        95.45,
+        297.35,
+        299.51,
+        479.78000000000003
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [146, 616, 463, 1000], \"label\": \"Chair under girl with green shorts.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        146.0,
+        616.0,
+        463.0,
+        1000.0
+      ],
+      "swap_bbox": [
+        93.44,
+        295.68,
+        296.32,
+        480.0
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9649
+    },
+    {
+      "idx": 1595,
+      "image_id": 498297,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000498297.jpg",
+      "width": 640,
+      "height": 253,
+      "orig_expr": "a sheep that is next to two others",
+      "orig_gt": [
+        492.94,
+        53.86,
+        640.0,
+        193.14999999999998
+      ],
+      "orig_pred": [
+        193.92,
+        30.36,
+        503.68,
+        199.11100000000002
+      ],
+      "alt_expr": "A fluffy sheep standing between two other sheep.",
+      "alt_gt": [
+        195.33,
+        31.56,
+        507.09000000000003,
+        200.22
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[303, 120, 786, 780]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        303.0,
+        120.0,
+        786.0,
+        780.0
+      ],
+      "swap_bbox": [
+        193.92,
+        30.36,
+        503.04,
+        197.34
+      ],
+      "iou_origpred_swappred": 0.9875,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9591
+    },
+    {
+      "idx": 1597,
+      "image_id": 490016,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000490016.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "Elephant walking in the water.",
+      "orig_gt": [
+        96.91,
+        73.89,
+        274.43,
+        317.61
+      ],
+      "orig_pred": [
+        282.24,
+        66.185,
+        420.48,
+        311.283
+      ],
+      "alt_expr": "Elephant on the right",
+      "alt_gt": [
+        278.6,
+        63.19,
+        421.26,
+        314.98
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[441, 155, 657, 729]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        441.0,
+        155.0,
+        657.0,
+        729.0
+      ],
+      "swap_bbox": [
+        282.24,
+        66.185,
+        420.48,
+        311.283
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9433
+    },
+    {
+      "idx": 1606,
+      "image_id": 477580,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000477580.jpg",
+      "width": 640,
+      "height": 425,
+      "orig_expr": "a carrot going across the others.",
+      "orig_gt": [
+        18.0,
+        277.0,
+        236.0,
+        419.0
+      ],
+      "orig_pred": [
+        163.2,
+        334.90000000000003,
+        449.91999999999996,
+        424.15
+      ],
+      "alt_expr": "A bottle of red wine, labeled ChocoVine, which has a picture of a windmill on it.",
+      "alt_gt": [
+        234.57,
+        0.77,
+        340.81,
+        261.31
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 5,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [368, 0, 533, 583], \"label\": \"A bottle of red wine, labeled ChocoVine, which has a picture of a windmill on it.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        368.0,
+        0.0,
+        533.0,
+        583.0
+      ],
+      "swap_bbox": [
+        235.51999999999998,
+        0.0,
+        341.12,
+        247.77499999999998
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9342
+    },
+    {
+      "idx": 1629,
+      "image_id": 477580,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000477580.jpg",
+      "width": 640,
+      "height": 425,
+      "orig_expr": "A bottle of wine which is kept in the  middle of vegetables",
+      "orig_gt": [
+        234.57,
+        0.77,
+        340.81,
+        261.31
+      ],
+      "orig_pred": [
+        292.48,
+        207.4,
+        558.72,
+        312.8
+      ],
+      "alt_expr": "The carrot to the left of the broccol.",
+      "alt_gt": [
+        18.0,
+        277.0,
+        236.0,
+        419.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 5,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [28, 667, 370, 1000], \"label\": \"The carrot to the left of the broccol.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        28.0,
+        667.0,
+        370.0,
+        1000.0
+      ],
+      "swap_bbox": [
+        17.92,
+        283.475,
+        236.8,
+        425.0
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9122
+    },
+    {
+      "idx": 1650,
+      "image_id": 358289,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000358289.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "White and blue bus with Tan fox banner.",
+      "orig_gt": [
+        12.39,
+        80.86,
+        234.14,
+        263.01
+      ],
+      "orig_pred": [
+        220.79999999999998,
+        63.196,
+        638.72,
+        269.437
+      ],
+      "alt_expr": "A double-decker buss between a single bus and another double decker buss in a parking lot",
+      "alt_gt": [
+        220.15,
+        63.13,
+        640.0,
+        271.73
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [345, 148, 998, 631], \"label\": \"A double-decker buss between a single bus and another double decker buss in a parking lot\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        345.0,
+        148.0,
+        998.0,
+        631.0
+      ],
+      "swap_bbox": [
+        220.79999999999998,
+        63.196,
+        638.72,
+        269.437
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9841
+    },
+    {
+      "idx": 1668,
+      "image_id": 105358,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000105358.jpg",
+      "width": 375,
+      "height": 500,
+      "orig_expr": "Man sitting in chair holding onto back of couch.",
+      "orig_gt": [
+        0.0,
+        195.72,
+        101.46,
+        399.53999999999996
+      ],
+      "orig_pred": [
+        231.75,
+        229.0,
+        327.75,
+        399.0
+      ],
+      "alt_expr": "An elderly man in a blue cardigan standing and holding a controller.",
+      "alt_gt": [
+        121.52,
+        91.08,
+        236.06,
+        449.18
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [329, 185, 624, 899], \"label\": \"An elderly man in a blue cardigan standing and holding a controller.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        329.0,
+        185.0,
+        624.0,
+        899.0
+      ],
+      "swap_bbox": [
+        123.375,
+        92.5,
+        234.0,
+        449.5
+      ],
+      "iou_origpred_swappred": 0.0069,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9612
+    },
+    {
+      "idx": 1712,
+      "image_id": 183435,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000183435.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "a chair at the front of a table.",
+      "orig_gt": [
+        395.34,
+        0.0,
+        640.0,
+        84.65
+      ],
+      "orig_pred": [
+        0.0,
+        84.546,
+        68.48,
+        421.876
+      ],
+      "alt_expr": "A group of six oranges on a wooden table surrounded by several other fruits and vegetables.",
+      "alt_gt": [
+        385.15,
+        177.2,
+        597.8199999999999,
+        318.53999999999996
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [599, 412, 930, 748], \"label\": \"A group of six oranges on a wooden table surrounded by several other fruits and vegetables.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        599.0,
+        412.0,
+        930.0,
+        748.0
+      ],
+      "swap_bbox": [
+        383.36,
+        175.92399999999998,
+        595.2,
+        319.396
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9651
+    },
+    {
+      "idx": 1803,
+      "image_id": 549599,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000549599.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "A woman carrying a gray bag",
+      "orig_gt": [
+        334.34,
+        20.24,
+        477.63,
+        399.48
+      ],
+      "orig_pred": [
+        33.28,
+        26.474,
+        206.72,
+        415.89799999999997
+      ],
+      "alt_expr": "woman in blue outfit with glasses, holding her phone",
+      "alt_gt": [
+        180.4,
+        24.95,
+        325.28999999999996,
+        422.2
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [278, 45, 506, 988], \"label\": \"woman in blue outfit with glasses, holding her phone\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        278.0,
+        45.0,
+        506.0,
+        988.0
+      ],
+      "swap_bbox": [
+        177.92000000000002,
+        19.215,
+        323.84000000000003,
+        421.876
+      ],
+      "iou_origpred_swappred": 0.0975,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9588
+    },
+    {
+      "idx": 1804,
+      "image_id": 549599,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000549599.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "A lady in a blue shirt sits on a brown bench holding her purse in front of her.",
+      "orig_gt": [
+        334.34,
+        20.24,
+        477.63,
+        399.48
+      ],
+      "orig_pred": [
+        177.92000000000002,
+        19.215,
+        323.84000000000003,
+        421.876
+      ],
+      "alt_expr": "woman in blue outfit with glasses, holding her phone",
+      "alt_gt": [
+        180.4,
+        24.95,
+        325.28999999999996,
+        422.2
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [278, 45, 506, 988], \"label\": \"woman in blue outfit with glasses, holding her phone\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        278.0,
+        45.0,
+        506.0,
+        988.0
+      ],
+      "swap_bbox": [
+        177.92000000000002,
+        19.215,
+        323.84000000000003,
+        421.876
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9588
+    },
+    {
+      "idx": 1938,
+      "image_id": 257102,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000257102.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "chair pushed up to table with nothing in front of it",
+      "orig_gt": [
+        115.97,
+        211.55,
+        216.17000000000002,
+        383.09000000000003
+      ],
+      "orig_pred": [
+        197.76,
+        232.715,
+        379.52,
+        427.0
+      ],
+      "alt_expr": "The chair closest to the camera.",
+      "alt_gt": [
+        200.94,
+        225.58,
+        380.76,
+        427.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[307, 545, 593, 988]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        307.0,
+        545.0,
+        593.0,
+        988.0
+      ],
+      "swap_bbox": [
+        196.48,
+        232.715,
+        379.52,
+        421.876
+      ],
+      "iou_origpred_swappred": 0.967,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9114
+    },
+    {
+      "idx": 1939,
+      "image_id": 257102,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000257102.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "Wooden chair with nothing in front of it",
+      "orig_gt": [
+        115.97,
+        211.55,
+        216.17000000000002,
+        383.09000000000003
+      ],
+      "orig_pred": [
+        197.76,
+        234.85000000000002,
+        379.52,
+        427.0
+      ],
+      "alt_expr": "The chair closest to the camera.",
+      "alt_gt": [
+        200.94,
+        225.58,
+        380.76,
+        427.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[307, 545, 593, 988]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        307.0,
+        545.0,
+        593.0,
+        988.0
+      ],
+      "swap_bbox": [
+        196.48,
+        232.715,
+        379.52,
+        421.876
+      ],
+      "iou_origpred_swappred": 0.9561,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9114
+    },
+    {
+      "idx": 1946,
+      "image_id": 523484,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000523484.jpg",
+      "width": 500,
+      "height": 375,
+      "orig_expr": "A wooden chair nearly hidden by a young man in a light colored shirt.",
+      "orig_gt": [
+        319.35,
+        113.45,
+        425.92,
+        208.76
+      ],
+      "orig_pred": [
+        206.5,
+        207.00000000000003,
+        374.0,
+        375.0
+      ],
+      "alt_expr": "brown and white cat",
+      "alt_gt": [
+        57.26,
+        170.72,
+        239.51999999999998,
+        369.90999999999997
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [175, 673, 433, 832], \"label\": \"brown and white cat\"},\n\t{\"bbox_2d\": [435, 404, 565, 5",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        175.0,
+        673.0,
+        433.0,
+        832.0
+      ],
+      "swap_bbox": [
+        87.5,
+        252.37500000000003,
+        216.5,
+        312.0
+      ],
+      "iou_origpred_swappred": 0.0169,
+      "hit_new_gt": false,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.2119
+    },
+    {
+      "idx": 1982,
+      "image_id": 470977,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000470977.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "baby sheep facing adult sheep",
+      "orig_gt": [
+        62.7,
+        181.05,
+        201.45999999999998,
+        299.25
+      ],
+      "orig_pred": [
+        165.12,
+        184.32,
+        330.24,
+        360.0
+      ],
+      "alt_expr": "A mother sheep laying in hay watching over her two babies.",
+      "alt_gt": [
+        355.45,
+        53.55,
+        640.0,
+        479.31
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [553, 105, 1000, 987], \"label\": \"A mother sheep laying in hay watching over her two babies.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        553.0,
+        105.0,
+        1000.0,
+        987.0
+      ],
+      "swap_bbox": [
+        353.92,
+        50.4,
+        640.0,
+        473.76
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9745
+    },
+    {
+      "idx": 2034,
+      "image_id": 489167,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000489167.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "An elephant that is holding the tail of another elephant.",
+      "orig_gt": [
+        1.92,
+        80.78,
+        342.37,
+        414.5
+      ],
+      "orig_pred": [
+        332.8,
+        125.11099999999999,
+        640.0,
+        378.322
+      ],
+      "alt_expr": "The back of an elephant whose tail is being held by the trunk of another elephant.",
+      "alt_gt": [
+        301.98,
+        120.69,
+        640.0,
+        383.24
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[520, 293, 1000, 888]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        520.0,
+        293.0,
+        1000.0,
+        888.0
+      ],
+      "swap_bbox": [
+        332.8,
+        125.11099999999999,
+        640.0,
+        379.176
+      ],
+      "iou_origpred_swappred": 0.9966,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8795
+    },
+    {
+      "idx": 2037,
+      "image_id": 226817,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000226817.jpg",
+      "width": 640,
+      "height": 429,
+      "orig_expr": "Male child in a short sleeved yellow shirt with a collar.",
+      "orig_gt": [
+        213.05,
+        50.8,
+        427.07000000000005,
+        421.96000000000004
+      ],
+      "orig_pred": [
+        0.0,
+        84.94200000000001,
+        241.28,
+        348.348
+      ],
+      "alt_expr": "an asian boy in a green long sleeved shirt playing wii",
+      "alt_gt": [
+        454.08,
+        83.85,
+        634.93,
+        428.71000000000004
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[707, 190, 980, 988]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        707.0,
+        190.0,
+        980.0,
+        988.0
+      ],
+      "swap_bbox": [
+        452.47999999999996,
+        81.51,
+        627.2,
+        423.852
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9296
+    },
+    {
+      "idx": 2061,
+      "image_id": 254176,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000254176.jpg",
+      "width": 500,
+      "height": 335,
+      "orig_expr": "A black motor bike with two head lights.",
+      "orig_gt": [
+        435.98,
+        107.02,
+        499.41,
+        249.56
+      ],
+      "orig_pred": [
+        0.0,
+        100.5,
+        224.0,
+        330.98
+      ],
+      "alt_expr": "A motorcycle covered in NO signs.",
+      "alt_gt": [
+        140.15,
+        164.27,
+        500.0,
+        335.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [427, 480, 998, 988], \"label\": \"A motorcycle covered in NO signs.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        427.0,
+        480.0,
+        998.0,
+        988.0
+      ],
+      "swap_bbox": [
+        213.5,
+        160.79999999999998,
+        499.0,
+        330.98
+      ],
+      "iou_origpred_swappred": 0.0182,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.7624
+    },
+    {
+      "idx": 2095,
+      "image_id": 468219,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000468219.jpg",
+      "width": 640,
+      "height": 446,
+      "orig_expr": "A man in a suit getting his tie fitted for a special event.",
+      "orig_gt": [
+        93.21,
+        105.24,
+        314.71,
+        440.99
+      ],
+      "orig_pred": [
+        225.27999999999997,
+        33.896,
+        558.72,
+        441.094
+      ],
+      "alt_expr": "A tall man fixing another man's tie",
+      "alt_gt": [
+        227.02,
+        36.66,
+        560.51,
+        441.48
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[351, 76, 873, 987]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        351.0,
+        76.0,
+        873.0,
+        987.0
+      ],
+      "swap_bbox": [
+        224.64,
+        33.896,
+        558.72,
+        440.202
+      ],
+      "iou_origpred_swappred": 0.9959,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9778
+    },
+    {
+      "idx": 2104,
+      "image_id": 222977,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000222977.jpg",
+      "width": 640,
+      "height": 439,
+      "orig_expr": "A BLACK AND WHITE PHOTO OF A MAN DRESSED IN BUSINESS ATTIRE ON SKIS..POSING",
+      "orig_gt": [
+        258.64,
+        3.72,
+        544.04,
+        434.79
+      ],
+      "orig_pred": [
+        0.0,
+        19.755,
+        104.32000000000001,
+        434.171
+      ],
+      "alt_expr": "The man wearing black shirt and with a letters NH",
+      "alt_gt": [
+        112.82,
+        4.91,
+        264.87,
+        439.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [171, 18, 402, 989], \"label\": \"The man wearing black shirt and with a letters NH\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        171.0,
+        18.0,
+        402.0,
+        989.0
+      ],
+      "swap_bbox": [
+        109.44000000000001,
+        7.901999999999999,
+        257.28000000000003,
+        434.171
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.913
+    },
+    {
+      "idx": 2169,
+      "image_id": 37122,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000037122.jpg",
+      "width": 640,
+      "height": 358,
+      "orig_expr": "A PIGEON FLYING SECOND POSITION WITH ANOTHER ONE",
+      "orig_gt": [
+        142.75,
+        183.81,
+        246.98000000000002,
+        318.42
+      ],
+      "orig_pred": [
+        418.56,
+        46.54,
+        627.2,
+        238.07000000000002
+      ],
+      "alt_expr": "A bird flying to the right of another bird.",
+      "alt_gt": [
+        417.28,
+        46.19,
+        628.23,
+        237.9
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[654, 130, 980, 665]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        654.0,
+        130.0,
+        980.0,
+        665.0
+      ],
+      "swap_bbox": [
+        418.56,
+        46.54,
+        627.2,
+        238.07000000000002
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9864
+    },
+    {
+      "idx": 2177,
+      "image_id": 296760,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000296760.jpg",
+      "width": 500,
+      "height": 400,
+      "orig_expr": "A black and white dog lying on a bed with two other dogs.",
+      "orig_gt": [
+        308.82,
+        168.6,
+        500.0,
+        396.56
+      ],
+      "orig_pred": [
+        188.5,
+        64.8,
+        311.5,
+        155.20000000000002
+      ],
+      "alt_expr": "Black dog.",
+      "alt_gt": [
+        190.15,
+        166.08,
+        388.18,
+        400.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [377, 410, 760, 989], \"label\": \"Black dog.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        377.0,
+        410.0,
+        760.0,
+        989.0
+      ],
+      "swap_bbox": [
+        188.5,
+        164.0,
+        380.0,
+        395.6
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9251
+    },
+    {
+      "idx": 2178,
+      "image_id": 558804,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000558804.jpg",
+      "width": 640,
+      "height": 494,
+      "orig_expr": "Red Sox player with both arms crossed in front of him and a bat pointing away from his body.",
+      "orig_gt": [
+        328.22,
+        31.71,
+        506.24,
+        441.15
+      ],
+      "orig_pred": [
+        116.47999999999999,
+        63.232,
+        356.48,
+        450.528
+      ],
+      "alt_expr": "baseball player on left side, holding bat by his leg",
+      "alt_gt": [
+        119.43,
+        67.31,
+        356.11,
+        451.66
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [183, 128, 557, 912], \"label\": \"baseball player on left side, holding bat by his leg\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        183.0,
+        128.0,
+        557.0,
+        912.0
+      ],
+      "swap_bbox": [
+        117.12,
+        63.232,
+        356.48,
+        450.528
+      ],
+      "iou_origpred_swappred": 0.9973,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9756
+    },
+    {
+      "idx": 2259,
+      "image_id": 116040,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000116040.jpg",
+      "width": 503,
+      "height": 640,
+      "orig_expr": "A white red and blue airplane in the sky next to 2 other planes",
+      "orig_gt": [
+        87.07,
+        119.0,
+        297.51,
+        287.35
+      ],
+      "orig_pred": [
+        84.504,
+        241.28,
+        367.19,
+        420.48
+      ],
+      "alt_expr": "A fighter jet in the middle.",
+      "alt_gt": [
+        89.17,
+        246.93,
+        359.55,
+        420.95000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[168, 377, 732, 657]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        168.0,
+        377.0,
+        732.0,
+        657.0
+      ],
+      "swap_bbox": [
+        84.504,
+        241.28,
+        368.19599999999997,
+        420.48
+      ],
+      "iou_origpred_swappred": 0.9965,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9207
+    },
+    {
+      "idx": 2294,
+      "image_id": 538196,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000538196.jpg",
+      "width": 640,
+      "height": 640,
+      "orig_expr": "video displays in a hall",
+      "orig_gt": [
+        377.34,
+        422.55,
+        556.38,
+        636.14
+      ],
+      "orig_pred": [
+        206.72,
+        440.31999999999994,
+        382.71999999999997,
+        602.24
+      ],
+      "alt_expr": "a tv underneath the clocl",
+      "alt_gt": [
+        235.49,
+        445.5,
+        381.4,
+        600.08
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [317, 685, 598, 941], \"label\": \"a tv underneath the clocl\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        317.0,
+        685.0,
+        598.0,
+        941.0
+      ],
+      "swap_bbox": [
+        202.88,
+        438.40000000000003,
+        382.71999999999997,
+        602.24
+      ],
+      "iou_origpred_swappred": 0.9672,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.7655
+    },
+    {
+      "idx": 2358,
+      "image_id": 223459,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000223459.jpg",
+      "width": 640,
+      "height": 524,
+      "orig_expr": "The number one jet in the Blue Angles.",
+      "orig_gt": [
+        396.01,
+        256.3,
+        546.8299999999999,
+        404.08000000000004
+      ],
+      "orig_pred": [
+        284.16,
+        322.784,
+        416.64,
+        475.79200000000003
+      ],
+      "alt_expr": "plane to far left",
+      "alt_gt": [
+        284.65,
+        324.64,
+        414.84,
+        476.48
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[442, 655, 651, 908]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        442.0,
+        655.0,
+        651.0,
+        908.0
+      ],
+      "swap_bbox": [
+        282.88,
+        343.22,
+        416.64,
+        475.79200000000003
+      ],
+      "iou_origpred_swappred": 0.8592,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8527
+    },
+    {
+      "idx": 2500,
+      "image_id": 40433,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000040433.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "An elephant out from under the shade with two short husks showing.",
+      "orig_gt": [
+        175.14,
+        146.49,
+        322.15999999999997,
+        315.14
+      ],
+      "orig_pred": [
+        339.20000000000005,
+        103.67999999999999,
+        558.72,
+        314.40000000000003
+      ],
+      "alt_expr": "An elephant which is standing on the right side of the two elephants.",
+      "alt_gt": [
+        328.25,
+        105.58,
+        564.52,
+        314.09
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [528, 216, 885, 655], \"label\": \"An elephant which is standing on the right side of the two elephants.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        528.0,
+        216.0,
+        885.0,
+        655.0
+      ],
+      "swap_bbox": [
+        337.92,
+        103.67999999999999,
+        566.4,
+        314.40000000000003
+      ],
+      "iou_origpred_swappred": 0.9608,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9419
+    },
+    {
+      "idx": 2502,
+      "image_id": 524966,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000524966.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "a soccer player with the sun in his eyes",
+      "orig_gt": [
+        331.09,
+        0.0,
+        410.21999999999997,
+        180.9
+      ],
+      "orig_pred": [
+        368.0,
+        24.339000000000002,
+        561.92,
+        346.72400000000005
+      ],
+      "alt_expr": "It is a young black male wearing black rimmed glasses with his right foot on a soccer ball.",
+      "alt_gt": [
+        366.55,
+        23.09,
+        569.97,
+        347.41999999999996
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "[575, 57, 878, 807]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        575.0,
+        57.0,
+        878.0,
+        807.0
+      ],
+      "swap_bbox": [
+        368.0,
+        24.339000000000002,
+        561.92,
+        344.589
+      ],
+      "iou_origpred_swappred": 0.9934,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9413
+    },
+    {
+      "idx": 2509,
+      "image_id": 533220,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000533220.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "A green bush to the left of two other bushes",
+      "orig_gt": [
+        8.28,
+        31.4,
+        154.41,
+        158.79
+      ],
+      "orig_pred": [
+        280.32,
+        28.609,
+        426.24,
+        152.439
+      ],
+      "alt_expr": "A man with a purple shirt.",
+      "alt_gt": [
+        461.5,
+        131.59,
+        639.17,
+        422.62
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 5,
+      "swap_raw": "[697, 312, 984, 988]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        697.0,
+        312.0,
+        984.0,
+        988.0
+      ],
+      "swap_bbox": [
+        446.08,
+        133.224,
+        629.76,
+        421.876
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8649
+    },
+    {
+      "idx": 2525,
+      "image_id": 142431,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000142431.jpg",
+      "width": 480,
+      "height": 640,
+      "orig_expr": "Cracked clay in a gentleman's left hand",
+      "orig_gt": [
+        162.34,
+        375.2,
+        417.03999999999996,
+        545.24
+      ],
+      "orig_pred": [
+        0.96,
+        209.92000000000002,
+        192.48000000000002,
+        395.52
+      ],
+      "alt_expr": "A Playstation controller.",
+      "alt_gt": [
+        21.83,
+        211.29,
+        224.24,
+        390.90999999999997
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [19, 328, 399, 617], \"label\": \"A Playstation controller.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        19.0,
+        328.0,
+        399.0,
+        617.0
+      ],
+      "swap_bbox": [
+        9.12,
+        209.92000000000002,
+        191.52,
+        394.88
+      ],
+      "iou_origpred_swappred": 0.9491,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.7694
+    },
+    {
+      "idx": 2526,
+      "image_id": 142431,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000142431.jpg",
+      "width": 480,
+      "height": 640,
+      "orig_expr": "It appears to be a WiiMote, with a boy's fingers holding it up. Additionally, half of an xbox 360 controller.",
+      "orig_gt": [
+        162.34,
+        375.2,
+        417.03999999999996,
+        545.24
+      ],
+      "orig_pred": [
+        93.12,
+        350.08000000000004,
+        226.56,
+        487.68
+      ],
+      "alt_expr": "A Playstation controller.",
+      "alt_gt": [
+        21.83,
+        211.29,
+        224.24,
+        390.90999999999997
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [19, 328, 399, 617], \"label\": \"A Playstation controller.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        19.0,
+        328.0,
+        399.0,
+        617.0
+      ],
+      "swap_bbox": [
+        9.12,
+        209.92000000000002,
+        191.52,
+        394.88
+      ],
+      "iou_origpred_swappred": 0.0924,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.7694
+    },
+    {
+      "idx": 2528,
+      "image_id": 171478,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000171478.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "plane in the front",
+      "orig_gt": [
+        4.8,
+        70.29,
+        247.56,
+        211.34000000000003
+      ],
+      "orig_pred": [
+        300.15999999999997,
+        355.691,
+        541.4399999999999,
+        427.0
+      ],
+      "alt_expr": "a blue and yellow jet fighter plane emitting grey smoke",
+      "alt_gt": [
+        249.08,
+        158.2,
+        490.47,
+        287.07
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [382, 362, 775, 683], \"label\": \"a blue and yellow jet fighter plane emitting grey smoke\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        382.0,
+        362.0,
+        775.0,
+        683.0
+      ],
+      "swap_bbox": [
+        244.48000000000002,
+        154.57399999999998,
+        496.0,
+        291.641
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9023
+    },
+    {
+      "idx": 2604,
+      "image_id": 213005,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000213005.jpg",
+      "width": 640,
+      "height": 360,
+      "orig_expr": "One of three lambs sitting near their mom. It has two visible light teal spots on its back.",
+      "orig_gt": [
+        117.77,
+        162.85,
+        389.83,
+        297.36
+      ],
+      "orig_pred": [
+        312.32,
+        160.92000000000002,
+        512.0,
+        290.52000000000004
+      ],
+      "alt_expr": "sheep laying in grass",
+      "alt_gt": [
+        290.89,
+        62.2,
+        593.5999999999999,
+        243.17000000000002
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [453, 170, 930, 720], \"label\": \"sheep laying in grass\"},\n\t{\"bbox_2d\": [183, 457, 528, ",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        453.0,
+        170.0,
+        930.0,
+        720.0
+      ],
+      "swap_bbox": [
+        289.92,
+        61.2,
+        595.2,
+        259.2
+      ],
+      "iou_origpred_swappred": 0.2942,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9063
+    },
+    {
+      "idx": 2606,
+      "image_id": 205202,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000205202.jpg",
+      "width": 640,
+      "height": 483,
+      "orig_expr": "An empty brown wooden chair pushed up under a table next to three kids.",
+      "orig_gt": [
+        2.16,
+        341.55,
+        272.3,
+        477.70000000000005
+      ],
+      "orig_pred": [
+        8.96,
+        249.711,
+        113.28,
+        426.972
+      ],
+      "alt_expr": "A young man types on a laptop while two youngsters watch",
+      "alt_gt": [
+        98.99,
+        101.71,
+        475.39,
+        470.48999999999995
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [157, 200, 747, 987], \"label\": \"A young man types on a laptop while two youngsters watch\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        157.0,
+        200.0,
+        747.0,
+        987.0
+      ],
+      "swap_bbox": [
+        100.48,
+        96.60000000000001,
+        478.08,
+        476.721
+      ],
+      "iou_origpred_swappred": 0.0142,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9596
+    },
+    {
+      "idx": 2683,
+      "image_id": 490507,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000490507.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "Curious kitten closest to grabbing little bear looking for help.",
+      "orig_gt": [
+        340.49,
+        146.4,
+        573.4,
+        322.75
+      ],
+      "orig_pred": [
+        135.04,
+        128.1,
+        293.12,
+        304.024
+      ],
+      "alt_expr": "A cat to the left of two other cats.",
+      "alt_gt": [
+        137.83,
+        128.8,
+        292.26,
+        304.95000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[211, 300, 458, 712]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        211.0,
+        300.0,
+        458.0,
+        712.0
+      ],
+      "swap_bbox": [
+        135.04,
+        128.1,
+        293.12,
+        304.024
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.968
+    },
+    {
+      "idx": 2685,
+      "image_id": 285000,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000285000.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "Giraffe walking while another giraffe follows it.",
+      "orig_gt": [
+        393.33,
+        125.59,
+        597.45,
+        343.65999999999997
+      ],
+      "orig_pred": [
+        145.28,
+        127.246,
+        330.24,
+        341.6
+      ],
+      "alt_expr": "A large giraffe runs at the the back of the pack.",
+      "alt_gt": [
+        141.23,
+        128.21,
+        332.26,
+        343.65999999999997
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [227, 298, 516, 800], \"label\": \"A large giraffe runs at the the back of the pack.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        227.0,
+        298.0,
+        516.0,
+        800.0
+      ],
+      "swap_bbox": [
+        145.28,
+        127.246,
+        330.24,
+        341.6
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9548
+    },
+    {
+      "idx": 2743,
+      "image_id": 103430,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000103430.jpg",
+      "width": 500,
+      "height": 375,
+      "orig_expr": "The only bagel dog that is completely visible.",
+      "orig_gt": [
+        2.65,
+        3.59,
+        275.28999999999996,
+        351.23999999999995
+      ],
+      "orig_pred": [
+        292.5,
+        129.75,
+        500.0,
+        369.75
+      ],
+      "alt_expr": "the rightmost hotdog",
+      "alt_gt": [
+        294.92,
+        127.44,
+        500.0,
+        370.61
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[587, 349, 1000, 989]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        587.0,
+        349.0,
+        1000.0,
+        989.0
+      ],
+      "swap_bbox": [
+        293.5,
+        130.875,
+        500.0,
+        370.875
+      ],
+      "iou_origpred_swappred": 0.9859,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9781
+    },
+    {
+      "idx": 2775,
+      "image_id": 263744,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000263744.jpg",
+      "width": 500,
+      "height": 375,
+      "orig_expr": "an upside down apple beneath an orange",
+      "orig_gt": [
+        305.77,
+        169.81,
+        411.46999999999997,
+        293.51
+      ],
+      "orig_pred": [
+        266.0,
+        72.0,
+        350.0,
+        187.5
+      ],
+      "alt_expr": "An orange with a sticker in a black and white photo, under a banana.",
+      "alt_gt": [
+        328.82,
+        64.41,
+        453.0,
+        183.38
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "[655, 173, 895, 484]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        655.0,
+        173.0,
+        895.0,
+        484.0
+      ],
+      "swap_bbox": [
+        327.5,
+        64.875,
+        447.5,
+        181.5
+      ],
+      "iou_origpred_swappred": 0.116,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9272
+    },
+    {
+      "idx": 2784,
+      "image_id": 316557,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000316557.jpg",
+      "width": 604,
+      "height": 640,
+      "orig_expr": "Person in light colored jacket and wearing a cap at the end of the line.",
+      "orig_gt": [
+        332.26,
+        133.8,
+        411.14,
+        435.54
+      ],
+      "orig_pred": [
+        32.012,
+        33.28,
+        248.84799999999998,
+        604.16
+      ],
+      "alt_expr": "The first man in line.",
+      "alt_gt": [
+        28.76,
+        35.96,
+        247.37,
+        605.48
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [52, 52, 412, 944], \"label\": \"The first man in line.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        52.0,
+        52.0,
+        412.0,
+        944.0
+      ],
+      "swap_bbox": [
+        31.407999999999998,
+        33.28,
+        248.84799999999998,
+        604.16
+      ],
+      "iou_origpred_swappred": 0.9972,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9745
+    },
+    {
+      "idx": 2795,
+      "image_id": 547974,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000547974.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "The back end of the elephant in the front.",
+      "orig_gt": [
+        327.41,
+        246.67,
+        433.56000000000006,
+        405.9
+      ],
+      "orig_pred": [
+        170.24,
+        359.04,
+        480.0,
+        480.0
+      ],
+      "alt_expr": "An elephant with a woman on top of it with a flower in her hair.",
+      "alt_gt": [
+        204.94,
+        361.35,
+        480.0,
+        474.61
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [506, 511, 672, 845], \"label\": \"An elephant with a woman on top of it with a flower in her hair.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        506.0,
+        511.0,
+        672.0,
+        845.0
+      ],
+      "swap_bbox": [
+        323.84000000000003,
+        245.28,
+        430.08000000000004,
+        405.59999999999997
+      ],
+      "iou_origpred_swappred": 0.0998,
+      "hit_new_gt": false,
+      "hit_orig_gt": true,
+      "iou_with_alt_gt": 0.1081
+    },
+    {
+      "idx": 2818,
+      "image_id": 482731,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000482731.jpg",
+      "width": 640,
+      "height": 399,
+      "orig_expr": "A player with no 49",
+      "orig_gt": [
+        319.98,
+        83.11,
+        468.37,
+        323.12
+      ],
+      "orig_pred": [
+        107.52000000000001,
+        112.91699999999999,
+        366.71999999999997,
+        327.579
+      ],
+      "alt_expr": "a man in baseball uniform straddled with hand ready to catch a ball.",
+      "alt_gt": [
+        107.6,
+        113.87,
+        367.62,
+        329.96000000000004
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[168, 286, 573, 821]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        168.0,
+        286.0,
+        573.0,
+        821.0
+      ],
+      "swap_bbox": [
+        107.52000000000001,
+        114.11399999999999,
+        366.71999999999997,
+        327.579
+      ],
+      "iou_origpred_swappred": 0.9944,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9841
+    },
+    {
+      "idx": 2823,
+      "image_id": 63238,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000063238.jpg",
+      "width": 500,
+      "height": 375,
+      "orig_expr": "Dark brown sandwich to left of white sandwich in middle row of food platters.",
+      "orig_gt": [
+        135.67,
+        5.06,
+        310.11,
+        168.54
+      ],
+      "orig_pred": [
+        1.0,
+        151.5,
+        101.0,
+        292.875
+      ],
+      "alt_expr": "sandwich on white bread",
+      "alt_gt": [
+        250.0,
+        1.27,
+        429.9,
+        102.61999999999999
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [258, 236, 623, 481], \"label\": \"sandwich on white bread\"},\n\t{\"bbox_2d\": [278, 102, 597, ",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        258.0,
+        236.0,
+        623.0,
+        481.0
+      ],
+      "swap_bbox": [
+        129.0,
+        88.5,
+        311.5,
+        180.375
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": false,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.0254
+    },
+    {
+      "idx": 2852,
+      "image_id": 547974,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000547974.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "An elephant with a woman on top of it with a flower in her hair.",
+      "orig_gt": [
+        204.94,
+        361.35,
+        480.0,
+        474.61
+      ],
+      "orig_pred": [
+        323.84000000000003,
+        245.28,
+        430.08000000000004,
+        405.59999999999997
+      ],
+      "alt_expr": "A woman in a dark shirt and pink pants",
+      "alt_gt": [
+        210.34,
+        215.73,
+        344.09000000000003,
+        445.48
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [328, 452, 547, 924], \"label\": \"A woman in a dark shirt and pink pants\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        328.0,
+        452.0,
+        547.0,
+        924.0
+      ],
+      "swap_bbox": [
+        209.92000000000002,
+        216.96,
+        350.08000000000004,
+        443.52000000000004
+      ],
+      "iou_origpred_swappred": 0.0944,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9416
+    },
+    {
+      "idx": 2878,
+      "image_id": 43655,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000043655.jpg",
+      "width": 640,
+      "height": 383,
+      "orig_expr": "A cat, sitting in a cushion, with all its paws inside the cushion.",
+      "orig_gt": [
+        386.89,
+        139.53,
+        549.8,
+        253.07
+      ],
+      "orig_pred": [
+        192.0,
+        150.519,
+        347.52000000000004,
+        285.335
+      ],
+      "alt_expr": "An empty chair directly to the left of the leftmost of two cats and behind a second empty chair that is closer to the foreground.",
+      "alt_gt": [
+        0.0,
+        121.08,
+        113.66,
+        378.88
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [376, 148, 604, 436], \"label\": \"An empty chair directly to the left of the leftmost of two cats and behind a second empty chair that is closer to the foreground.\"}\n]\n",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        376.0,
+        148.0,
+        604.0,
+        436.0
+      ],
+      "swap_bbox": [
+        240.64,
+        56.684,
+        386.56,
+        166.988
+      ],
+      "iou_origpred_swappred": 0.0499,
+      "hit_new_gt": false,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.0
+    },
+    {
+      "idx": 2911,
+      "image_id": 171484,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000171484.jpg",
+      "width": 640,
+      "height": 386,
+      "orig_expr": "A dark brown and white giraffe facing to the right.",
+      "orig_gt": [
+        479.78,
+        128.38,
+        627.14,
+        336.56
+      ],
+      "orig_pred": [
+        413.44,
+        68.708,
+        504.96000000000004,
+        342.382
+      ],
+      "alt_expr": "A giraffe looking to the left behind another giraffe located to the left of two more giraffes",
+      "alt_gt": [
+        9.54,
+        104.09,
+        215.12,
+        337.42
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [12, 271, 352, 876], \"label\": \"A giraffe looking to the left behind another giraffe located to the left of two more giraffes\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        12.0,
+        271.0,
+        352.0,
+        876.0
+      ],
+      "swap_bbox": [
+        7.68,
+        104.60600000000001,
+        225.27999999999997,
+        338.136
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9399
+    },
+    {
+      "idx": 2960,
+      "image_id": 217893,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000217893.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A flat screen computer monitor with audio plugs inserted in the front panel.",
+      "orig_gt": [
+        85.21,
+        118.92,
+        248.08999999999997,
+        264.54
+      ],
+      "orig_pred": [
+        280.32,
+        165.6,
+        426.24,
+        309.6
+      ],
+      "alt_expr": "A CRT monitor with a black & white photo of Bruce Lee displayed.",
+      "alt_gt": [
+        275.09,
+        166.98,
+        425.65999999999997,
+        306.23
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[438, 355, 666, 645]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        438.0,
+        355.0,
+        666.0,
+        645.0
+      ],
+      "swap_bbox": [
+        280.32,
+        170.39999999999998,
+        426.24,
+        309.6
+      ],
+      "iou_origpred_swappred": 0.9667,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9166
+    },
+    {
+      "idx": 2982,
+      "image_id": 444033,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000444033.jpg",
+      "width": 640,
+      "height": 426,
+      "orig_expr": "the gray and blue shirt",
+      "orig_gt": [
+        561.28,
+        234.11,
+        639.96,
+        415.45000000000005
+      ],
+      "orig_pred": [
+        0.0,
+        113.742,
+        81.28,
+        269.658
+      ],
+      "alt_expr": "Woman with hands on the pizza box.",
+      "alt_gt": [
+        332.18,
+        130.19,
+        512.16,
+        324.53
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "[516, 312, 793, 760]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        516.0,
+        312.0,
+        793.0,
+        760.0
+      ],
+      "swap_bbox": [
+        330.24,
+        132.912,
+        507.52000000000004,
+        323.76
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9467
+    },
+    {
+      "idx": 2997,
+      "image_id": 244875,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000244875.jpg",
+      "width": 417,
+      "height": 500,
+      "orig_expr": "The car that is in the front.",
+      "orig_gt": [
+        285.39,
+        88.84,
+        416.85,
+        338.28
+      ],
+      "orig_pred": [
+        0.0,
+        1.0,
+        321.92400000000004,
+        457.5
+      ],
+      "alt_expr": "white car in road",
+      "alt_gt": [
+        0.0,
+        11.82,
+        332.21,
+        456.64
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [0, 2, 772, 915], \"label\": \"white car in road\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        0.0,
+        2.0,
+        772.0,
+        915.0
+      ],
+      "swap_bbox": [
+        0.0,
+        1.0,
+        321.92400000000004,
+        457.5
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.945
+    },
+    {
+      "idx": 3081,
+      "image_id": 470912,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000470912.jpg",
+      "width": 488,
+      "height": 640,
+      "orig_expr": "A white remote control in a box with a kitten",
+      "orig_gt": [
+        83.16,
+        307.29,
+        241.09,
+        550.76
+      ],
+      "orig_pred": [
+        90.28,
+        216.96,
+        227.40800000000002,
+        347.52000000000004
+      ],
+      "alt_expr": "The black remote next to the kitten.",
+      "alt_gt": [
+        89.44,
+        217.78,
+        227.12,
+        350.57
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [183, 339, 466, 543], \"label\": \"The black remote next to the kitten.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        183.0,
+        339.0,
+        466.0,
+        543.0
+      ],
+      "swap_bbox": [
+        89.304,
+        216.96,
+        227.40800000000002,
+        347.52000000000004
+      ],
+      "iou_origpred_swappred": 0.9929,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9681
+    },
+    {
+      "idx": 3095,
+      "image_id": 84162,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000084162.jpg",
+      "width": 640,
+      "height": 360,
+      "orig_expr": "A decorated passenger ship is waiting for departure in a port.",
+      "orig_gt": [
+        82.44,
+        31.97,
+        412.94,
+        246.74
+      ],
+      "orig_pred": [
+        391.03999999999996,
+        207.71999999999997,
+        640.0,
+        327.6
+      ],
+      "alt_expr": "This picture shows a ferry boat transporting people.",
+      "alt_gt": [
+        385.89,
+        161.8,
+        638.29,
+        328.45000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [612, 577, 1000, 910], \"label\": \"This picture shows a ferry boat transporting people.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        612.0,
+        577.0,
+        1000.0,
+        910.0
+      ],
+      "swap_bbox": [
+        391.68,
+        207.71999999999997,
+        640.0,
+        327.6
+      ],
+      "iou_origpred_swappred": 0.9974,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.6994
+    },
+    {
+      "idx": 3098,
+      "image_id": 79111,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000079111.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "the stick sticking out the farthest",
+      "orig_gt": [
+        309.83,
+        169.0,
+        614.74,
+        411.53
+      ],
+      "orig_pred": [
+        181.11999999999998,
+        53.802,
+        497.92,
+        242.10899999999998
+      ],
+      "alt_expr": "A wooden bowl containing another wooden bowl.",
+      "alt_gt": [
+        37.6,
+        59.49,
+        441.27000000000004,
+        411.19
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "[62,71,661,962]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        62.0,
+        71.0,
+        661.0,
+        962.0
+      ],
+      "swap_bbox": [
+        39.68,
+        30.316999999999997,
+        423.04,
+        410.774
+      ],
+      "iou_origpred_swappred": 0.2848,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8793
+    },
+    {
+      "idx": 3121,
+      "image_id": 155549,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000155549.jpg",
+      "width": 640,
+      "height": 425,
+      "orig_expr": "a brown sofa in front of the television beside the wall",
+      "orig_gt": [
+        371.19,
+        234.39,
+        529.88,
+        416.78999999999996
+      ],
+      "orig_pred": [
+        118.4,
+        318.75,
+        305.28,
+        419.9
+      ],
+      "alt_expr": "A red recliner viewed through a fisheye lense.",
+      "alt_gt": [
+        122.64,
+        320.19,
+        302.97,
+        425.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [187, 755, 477, 988], \"label\": \"A red recliner viewed through a fisheye lense.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        187.0,
+        755.0,
+        477.0,
+        988.0
+      ],
+      "swap_bbox": [
+        119.68,
+        320.875,
+        305.28,
+        419.9
+      ],
+      "iou_origpred_swappred": 0.9723,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9194
+    },
+    {
+      "idx": 3124,
+      "image_id": 565018,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000565018.jpg",
+      "width": 417,
+      "height": 500,
+      "orig_expr": "A GUY IN ORANGE AND WHITE JERSEY REACHING FOR A FRISBEE.",
+      "orig_gt": [
+        188.31,
+        254.55,
+        315.58,
+        493.51
+      ],
+      "orig_pred": [
+        133.44,
+        295.5,
+        223.512,
+        500.0
+      ],
+      "alt_expr": "The shorter guy in yellow shirt trying to catch frisbee.",
+      "alt_gt": [
+        131.11,
+        296.99,
+        218.91000000000003,
+        492.62
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [322, 591, 536, 1000], \"label\": \"The shorter guy in yellow shirt trying to catch frisbee.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        322.0,
+        591.0,
+        536.0,
+        1000.0
+      ],
+      "swap_bbox": [
+        134.274,
+        295.5,
+        223.512,
+        500.0
+      ],
+      "iou_origpred_swappred": 0.9907,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8775
+    },
+    {
+      "idx": 3195,
+      "image_id": 128475,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000128475.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "A ramekin with yellow custard behind another ramekin",
+      "orig_gt": [
+        489.21,
+        30.74,
+        640.0,
+        183.49
+      ],
+      "orig_pred": [
+        305.28,
+        61.06099999999999,
+        531.8399999999999,
+        223.74800000000002
+      ],
+      "alt_expr": "the foremost donut",
+      "alt_gt": [
+        16.31,
+        216.86,
+        304.18,
+        421.24
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "[19,505,477,986]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        19.0,
+        505.0,
+        477.0,
+        986.0
+      ],
+      "swap_bbox": [
+        12.16,
+        215.635,
+        305.28,
+        421.022
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9752
+    },
+    {
+      "idx": 3196,
+      "image_id": 504187,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000504187.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "zebra in a cage",
+      "orig_gt": [
+        386.07,
+        214.95,
+        529.44,
+        334.91999999999996
+      ],
+      "orig_pred": [
+        241.28,
+        228.95999999999998,
+        395.52,
+        347.03999999999996
+      ],
+      "alt_expr": "A zebra eating hay standing next to another zebra.",
+      "alt_gt": [
+        242.21,
+        227.4,
+        409.92,
+        347.8
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [567, 445, 820, 697], \"label\": \"A zebra eating hay standing next to another zebra.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        567.0,
+        445.0,
+        820.0,
+        697.0
+      ],
+      "swap_bbox": [
+        362.88,
+        213.6,
+        524.8,
+        334.56
+      ],
+      "iou_origpred_swappred": 0.1003,
+      "hit_new_gt": false,
+      "hit_orig_gt": true,
+      "iou_with_alt_gt": 0.1451
+    },
+    {
+      "idx": 3269,
+      "image_id": 495609,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000495609.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "an elephant walking in the front",
+      "orig_gt": [
+        299.45,
+        208.51,
+        513.51,
+        384.85
+      ],
+      "orig_pred": [
+        91.52,
+        178.059,
+        392.32,
+        386.435
+      ],
+      "alt_expr": "The elephant in front.",
+      "alt_gt": [
+        91.16,
+        177.52,
+        410.68999999999994,
+        386.70000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[143, 417, 613, 905]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        143.0,
+        417.0,
+        613.0,
+        905.0
+      ],
+      "swap_bbox": [
+        91.52,
+        178.059,
+        392.32,
+        386.435
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9378
+    },
+    {
+      "idx": 3365,
+      "image_id": 209467,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000209467.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "The leather chair is facing the television.",
+      "orig_gt": [
+        0.95,
+        378.12,
+        261.88,
+        480.0
+      ],
+      "orig_pred": [
+        398.72,
+        242.88,
+        526.72,
+        372.96000000000004
+      ],
+      "alt_expr": "A black chair underneath a window",
+      "alt_gt": [
+        399.76,
+        242.62,
+        539.42,
+        372.11
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [623, 504, 809, 777], \"label\": \"A black chair underneath a window\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        623.0,
+        504.0,
+        809.0,
+        777.0
+      ],
+      "swap_bbox": [
+        398.72,
+        241.92000000000002,
+        517.76,
+        372.96000000000004
+      ],
+      "iou_origpred_swappred": 0.9237,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8303
+    },
+    {
+      "idx": 3388,
+      "image_id": 288234,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000288234.jpg",
+      "width": 640,
+      "height": 424,
+      "orig_expr": "the right leg of a person playing a baseman in a baseball game",
+      "orig_gt": [
+        0.0,
+        142.07,
+        101.32,
+        364.53
+      ],
+      "orig_pred": [
+        152.32,
+        1.696,
+        456.32,
+        418.912
+      ],
+      "alt_expr": "A boy playing baseball wearing a blue and white uniform.",
+      "alt_gt": [
+        152.18,
+        0.72,
+        458.46,
+        418.98
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[238, 0, 714, 988]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        238.0,
+        0.0,
+        714.0,
+        988.0
+      ],
+      "swap_bbox": [
+        152.32,
+        0.0,
+        456.96,
+        418.912
+      ],
+      "iou_origpred_swappred": 0.9939,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9928
+    },
+    {
+      "idx": 3567,
+      "image_id": 315221,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000315221.jpg",
+      "width": 640,
+      "height": 353,
+      "orig_expr": "A bird that is off the ground.",
+      "orig_gt": [
+        28.15,
+        112.59,
+        180.3,
+        278.44
+      ],
+      "orig_pred": [
+        486.4,
+        109.077,
+        592.0,
+        260.161
+      ],
+      "alt_expr": "The bird in front of the other bird.",
+      "alt_gt": [
+        486.32,
+        109.54,
+        597.68,
+        261.04
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[758, 309, 924, 735]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        758.0,
+        309.0,
+        924.0,
+        735.0
+      ],
+      "swap_bbox": [
+        485.12,
+        109.077,
+        591.36,
+        259.455
+      ],
+      "iou_origpred_swappred": 0.9775,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9209
+    },
+    {
+      "idx": 3630,
+      "image_id": 22287,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000022287.jpg",
+      "width": 425,
+      "height": 640,
+      "orig_expr": "A black and white zebra standing in the dirt next to another zebra and a giaraff.",
+      "orig_gt": [
+        1.44,
+        388.31,
+        214.29,
+        631.37
+      ],
+      "orig_pred": [
+        193.375,
+        375.67999999999995,
+        368.475,
+        640.0
+      ],
+      "alt_expr": "A zebra which is near the giraffe",
+      "alt_gt": [
+        187.98,
+        373.09,
+        367.35,
+        631.39
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [455, 587, 867, 1000], \"label\": \"A zebra which is near the giraffe\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        455.0,
+        587.0,
+        867.0,
+        1000.0
+      ],
+      "swap_bbox": [
+        193.375,
+        375.67999999999995,
+        368.475,
+        640.0
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9244
+    },
+    {
+      "idx": 3662,
+      "image_id": 153814,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000153814.jpg",
+      "width": 612,
+      "height": 612,
+      "orig_expr": "The cheese and pepperoni pizza farthest away from the woman sitting at the table.",
+      "orig_gt": [
+        0.0,
+        279.03,
+        612.0,
+        612.0
+      ],
+      "orig_pred": [
+        132.192,
+        175.03199999999998,
+        463.896,
+        269.28000000000003
+      ],
+      "alt_expr": "The woman with  the black tank top is sitting in front of a pizza that is on the table.",
+      "alt_gt": [
+        40.7,
+        4.5,
+        480.33,
+        203.76
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [228, 0, 870, 352], \"label\": \"The woman with  the black tank top is sitting in front of a pizza that is on the table.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        228.0,
+        0.0,
+        870.0,
+        352.0
+      ],
+      "swap_bbox": [
+        139.536,
+        0.0,
+        532.4399999999999,
+        215.42399999999998
+      ],
+      "iou_origpred_swappred": 0.1274,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.6509
+    },
+    {
+      "idx": 3668,
+      "image_id": 111000,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000111000.jpg",
+      "width": 500,
+      "height": 333,
+      "orig_expr": "Man with both arms high above his head",
+      "orig_gt": [
+        183.34,
+        56.87,
+        246.94,
+        305.31
+      ],
+      "orig_pred": [
+        286.5,
+        30.969,
+        447.5,
+        292.041
+      ],
+      "alt_expr": "A guy in a black shirt and red shorts.",
+      "alt_gt": [
+        282.23,
+        30.7,
+        449.48,
+        292.02
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "[567, 93, 895, 877]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        567.0,
+        93.0,
+        895.0,
+        877.0
+      ],
+      "swap_bbox": [
+        283.5,
+        30.969,
+        447.5,
+        292.041
+      ],
+      "iou_origpred_swappred": 0.9817,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9795
+    },
+    {
+      "idx": 3692,
+      "image_id": 395013,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000395013.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "a police officer driving a motorcycle on the right side of the road",
+      "orig_gt": [
+        149.02,
+        129.1,
+        243.59,
+        316.33
+      ],
+      "orig_pred": [
+        261.12,
+        109.739,
+        381.44,
+        320.25
+      ],
+      "alt_expr": "a police bike without red and blue lights on",
+      "alt_gt": [
+        256.38,
+        131.16,
+        386.87,
+        325.73
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "There are none.",
+      "swap_status": "unparsable",
+      "swap_bbox_norm": null,
+      "swap_bbox": null
+    },
+    {
+      "idx": 3704,
+      "image_id": 65407,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000065407.jpg",
+      "width": 500,
+      "height": 358,
+      "orig_expr": "The red chair the woman in blue jeans is sitting in.",
+      "orig_gt": [
+        193.45,
+        79.76,
+        321.7,
+        182.79000000000002
+      ],
+      "orig_pred": [
+        171.5,
+        195.82600000000002,
+        500.0,
+        354.062
+      ],
+      "alt_expr": "A red chair that rick Walton is sitting on.",
+      "alt_gt": [
+        162.73,
+        196.24,
+        500.0,
+        358.0
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[333, 546, 1000, 989]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        333.0,
+        546.0,
+        1000.0,
+        989.0
+      ],
+      "swap_bbox": [
+        166.5,
+        195.46800000000002,
+        500.0,
+        354.062
+      ],
+      "iou_origpred_swappred": 0.9828,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9602
+    },
+    {
+      "idx": 3716,
+      "image_id": 210279,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000210279.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "A zebras neck is bent down.",
+      "orig_gt": [
+        0.0,
+        207.47,
+        269.38,
+        426.22
+      ],
+      "orig_pred": [
+        286.08,
+        56.791000000000004,
+        556.8,
+        327.509
+      ],
+      "alt_expr": "female zebra",
+      "alt_gt": [
+        287.53,
+        50.72,
+        554.05,
+        327.75
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [447, 133, 870, 767], \"label\": \"female zebra\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        447.0,
+        133.0,
+        870.0,
+        767.0
+      ],
+      "swap_bbox": [
+        286.08,
+        56.791000000000004,
+        556.8,
+        327.509
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9624
+    },
+    {
+      "idx": 3793,
+      "image_id": 510027,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000510027.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "The piece of bread second from the top.",
+      "orig_gt": [
+        51.17,
+        91.35,
+        386.2,
+        159.14999999999998
+      ],
+      "orig_pred": [
+        42.88,
+        136.32,
+        378.88,
+        262.08000000000004
+      ],
+      "alt_expr": "The container with carrots",
+      "alt_gt": [
+        39.79,
+        249.95,
+        368.08000000000004,
+        465.08
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 7,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [57, 521, 578, 977], \"label\": \"The container with carrots\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        57.0,
+        521.0,
+        578.0,
+        977.0
+      ],
+      "swap_bbox": [
+        36.480000000000004,
+        250.08,
+        369.91999999999996,
+        468.96
+      ],
+      "iou_origpred_swappred": 0.0353,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9665
+    },
+    {
+      "idx": 3795,
+      "image_id": 228215,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000228215.jpg",
+      "width": 480,
+      "height": 640,
+      "orig_expr": "A couch in the living room",
+      "orig_gt": [
+        0.0,
+        364.86,
+        108.6,
+        614.03
+      ],
+      "orig_pred": [
+        231.84,
+        401.28,
+        480.0,
+        632.96
+      ],
+      "alt_expr": "A brown couch with a blue jacket.",
+      "alt_gt": [
+        232.1,
+        404.6,
+        480.0,
+        632.58
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [483, 627, 1000, 989], \"label\": \"A brown couch with a blue jacket.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        483.0,
+        627.0,
+        1000.0,
+        989.0
+      ],
+      "swap_bbox": [
+        231.84,
+        401.28,
+        480.0,
+        632.96
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.983
+    },
+    {
+      "idx": 3798,
+      "image_id": 90310,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000090310.jpg",
+      "width": 640,
+      "height": 395,
+      "orig_expr": "A small black bear standing in front of another bear in the grass.",
+      "orig_gt": [
+        49.71,
+        90.54,
+        313.34,
+        336.42
+      ],
+      "orig_pred": [
+        269.44,
+        28.044999999999998,
+        640.0,
+        272.54999999999995
+      ],
+      "alt_expr": "The right most black bear",
+      "alt_gt": [
+        268.71,
+        27.11,
+        640.0,
+        277.36
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "[422, 71, 1000, 690]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        422.0,
+        71.0,
+        1000.0,
+        690.0
+      ],
+      "swap_bbox": [
+        270.08,
+        28.044999999999998,
+        640.0,
+        272.54999999999995
+      ],
+      "iou_origpred_swappred": 0.9983,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9734
+    },
+    {
+      "idx": 3868,
+      "image_id": 242090,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000242090.jpg",
+      "width": 640,
+      "height": 440,
+      "orig_expr": "A man in a solid white shirt with his back turned.",
+      "orig_gt": [
+        416.27,
+        197.75,
+        584.36,
+        435.06
+      ],
+      "orig_pred": [
+        76.8,
+        165.44,
+        316.15999999999997,
+        440.0
+      ],
+      "alt_expr": "A black haired Indian man facing a vendor in front of bananas.",
+      "alt_gt": [
+        77.71,
+        162.1,
+        313.14,
+        434.1
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [120, 376, 494, 1000], \"label\": \"A black haired Indian man facing a vendor in front of bananas.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        120.0,
+        376.0,
+        494.0,
+        1000.0
+      ],
+      "swap_bbox": [
+        76.8,
+        165.44,
+        316.15999999999997,
+        440.0
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9511
+    },
+    {
+      "idx": 3891,
+      "image_id": 366148,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000366148.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A wooden bench facing the ocean.",
+      "orig_gt": [
+        2.15,
+        173.6,
+        281.34,
+        298.16999999999996
+      ],
+      "orig_pred": [
+        350.08000000000004,
+        184.32,
+        640.0,
+        343.68
+      ],
+      "alt_expr": "A wooden bench to the right of another wooden bench.",
+      "alt_gt": [
+        347.33,
+        180.13,
+        640.0,
+        341.93
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [547, 384, 1000, 716], \"label\": \"A wooden bench to the right of another wooden bench.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        547.0,
+        384.0,
+        1000.0,
+        716.0
+      ],
+      "swap_bbox": [
+        350.08000000000004,
+        184.32,
+        640.0,
+        343.68
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9547
+    },
+    {
+      "idx": 3898,
+      "image_id": 204529,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000204529.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A white strewn wine bottle.",
+      "orig_gt": [
+        299.69,
+        1.39,
+        391.71,
+        184.19
+      ],
+      "orig_pred": [
+        199.68,
+        0.96,
+        316.15999999999997,
+        350.88
+      ],
+      "alt_expr": "A bottle of Chardonnay.",
+      "alt_gt": [
+        41.2,
+        2.68,
+        158.63,
+        384.82
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [61, 0, 262, 805], \"label\": \"A bottle of Chardonnay.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        61.0,
+        0.0,
+        262.0,
+        805.0
+      ],
+      "swap_bbox": [
+        39.04,
+        0.0,
+        167.68,
+        386.40000000000003
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9028
+    },
+    {
+      "idx": 4123,
+      "image_id": 72396,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000072396.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "The woman who is not standing at the lap top computer.",
+      "orig_gt": [
+        515.76,
+        91.29,
+        640.0,
+        470.52000000000004
+      ],
+      "orig_pred": [
+        206.72,
+        102.72,
+        341.76,
+        270.23999999999995
+      ],
+      "alt_expr": "the speaker behind the laptop.",
+      "alt_gt": [
+        207.48,
+        104.0,
+        340.29999999999995,
+        272.91999999999996
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [728, 185, 798, 357], \"label\": \"the speaker behind the laptop.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        728.0,
+        185.0,
+        798.0,
+        357.0
+      ],
+      "swap_bbox": [
+        465.91999999999996,
+        88.8,
+        510.72,
+        171.35999999999999
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": false,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.0
+    },
+    {
+      "idx": 4168,
+      "image_id": 54282,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000054282.jpg",
+      "width": 640,
+      "height": 425,
+      "orig_expr": "A black ski.",
+      "orig_gt": [
+        110.92,
+        51.72,
+        264.66,
+        425.0
+      ],
+      "orig_pred": [
+        382.71999999999997,
+        138.55,
+        536.96,
+        372.3
+      ],
+      "alt_expr": "The skis sticking out behind the orange jacket.",
+      "alt_gt": [
+        385.59,
+        140.92,
+        535.8399999999999,
+        369.59
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [598, 326, 839, 876], \"label\": \"The skis sticking out behind the orange jacket.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        598.0,
+        326.0,
+        839.0,
+        876.0
+      ],
+      "swap_bbox": [
+        382.71999999999997,
+        138.55,
+        536.96,
+        372.3
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.953
+    },
+    {
+      "idx": 4187,
+      "image_id": 397760,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000397760.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "sheep facing left",
+      "orig_gt": [
+        234.32,
+        83.68,
+        530.5799999999999,
+        222.0
+      ],
+      "orig_pred": [
+        0.0,
+        108.96000000000001,
+        165.12,
+        285.59999999999997
+      ],
+      "alt_expr": "A black sheep lying down looking at the camera.",
+      "alt_gt": [
+        379.87,
+        180.65,
+        640.0,
+        377.81
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "[593, 376, 998, 788]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        593.0,
+        376.0,
+        998.0,
+        788.0
+      ],
+      "swap_bbox": [
+        379.52,
+        180.48,
+        638.72,
+        378.24
+      ],
+      "iou_origpred_swappred": 0.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9907
+    },
+    {
+      "idx": 4203,
+      "image_id": 257102,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000257102.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "the chair on the closest side of the table that is on the right",
+      "orig_gt": [
+        200.94,
+        225.58,
+        380.76,
+        427.0
+      ],
+      "orig_pred": [
+        343.04,
+        213.5,
+        478.08,
+        408.639
+      ],
+      "alt_expr": "Chair in kitchen near counter top.",
+      "alt_gt": [
+        336.13,
+        211.36,
+        477.98,
+        409.94000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [536, 500, 747, 957], \"label\": \"Chair in kitchen near counter top.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        536.0,
+        500.0,
+        747.0,
+        957.0
+      ],
+      "swap_bbox": [
+        343.04,
+        213.5,
+        478.08,
+        408.639
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9342
+    },
+    {
+      "idx": 4308,
+      "image_id": 504187,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000504187.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A zebra eating hay standing next to another zebra.",
+      "orig_gt": [
+        242.21,
+        227.4,
+        409.92,
+        347.8
+      ],
+      "orig_pred": [
+        362.88,
+        214.56,
+        524.8,
+        334.56
+      ],
+      "alt_expr": "zebra in a cage",
+      "alt_gt": [
+        386.07,
+        214.95,
+        529.44,
+        334.91999999999996
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [377, 477, 618, 723], \"label\": \"zebra in a cage\"},\n\t{\"bbox_2d\": [567, 445, 820, ",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        377.0,
+        477.0,
+        618.0,
+        723.0
+      ],
+      "swap_bbox": [
+        241.28,
+        228.95999999999998,
+        395.52,
+        347.03999999999996
+      ],
+      "iou_origpred_swappred": 0.1008,
+      "hit_new_gt": false,
+      "hit_orig_gt": true,
+      "iou_with_alt_gt": 0.0291
+    },
+    {
+      "idx": 4350,
+      "image_id": 311706,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000311706.jpg",
+      "width": 500,
+      "height": 375,
+      "orig_expr": "a man walking with long hair",
+      "orig_gt": [
+        183.4,
+        125.75,
+        266.42,
+        351.26
+      ],
+      "orig_pred": [
+        256.0,
+        121.5,
+        342.5,
+        356.625
+      ],
+      "alt_expr": "Man in green long sleeved shirt with light blue denim pants.",
+      "alt_gt": [
+        248.04,
+        116.03,
+        347.25,
+        361.55
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "[512, 322, 685, 951]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        512.0,
+        322.0,
+        685.0,
+        951.0
+      ],
+      "swap_bbox": [
+        256.0,
+        120.75,
+        342.5,
+        356.625
+      ],
+      "iou_origpred_swappred": 0.9968,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8376
+    },
+    {
+      "idx": 4351,
+      "image_id": 311706,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000311706.jpg",
+      "width": 500,
+      "height": 375,
+      "orig_expr": "A man with longer hair past his ears, standing to the right of another man",
+      "orig_gt": [
+        183.4,
+        125.75,
+        266.42,
+        351.26
+      ],
+      "orig_pred": [
+        256.0,
+        121.5,
+        342.5,
+        356.625
+      ],
+      "alt_expr": "Man in green long sleeved shirt with light blue denim pants.",
+      "alt_gt": [
+        248.04,
+        116.03,
+        347.25,
+        361.55
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 4,
+      "swap_raw": "[512, 322, 685, 951]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        512.0,
+        322.0,
+        685.0,
+        951.0
+      ],
+      "swap_bbox": [
+        256.0,
+        120.75,
+        342.5,
+        356.625
+      ],
+      "iou_origpred_swappred": 0.9968,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8376
+    },
+    {
+      "idx": 4394,
+      "image_id": 26421,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000026421.jpg",
+      "width": 640,
+      "height": 427,
+      "orig_expr": "The zebra back in the bushes.",
+      "orig_gt": [
+        185.14,
+        177.56,
+        369.15999999999997,
+        271.74
+      ],
+      "orig_pred": [
+        295.04,
+        193.00400000000002,
+        565.76,
+        416.752
+      ],
+      "alt_expr": "Zebra behind a tree with its mouth to the ground.",
+      "alt_gt": [
+        295.54,
+        195.46,
+        567.09,
+        418.07000000000005
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [461, 452, 884, 979], \"label\": \"Zebra behind a tree with its mouth to the ground.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        461.0,
+        452.0,
+        884.0,
+        979.0
+      ],
+      "swap_bbox": [
+        295.04,
+        193.00400000000002,
+        565.76,
+        418.033
+      ],
+      "iou_origpred_swappred": 0.9943,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9823
+    },
+    {
+      "idx": 4553,
+      "image_id": 149202,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000149202.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A cupcake that looks like a hat with a bow in front.",
+      "orig_gt": [
+        352.43,
+        120.0,
+        540.54,
+        285.40999999999997
+      ],
+      "orig_pred": [
+        202.88,
+        213.6,
+        414.72,
+        405.59999999999997
+      ],
+      "alt_expr": "A small black and white cake with a ribbon on top",
+      "alt_gt": [
+        207.1,
+        208.18,
+        418.52,
+        405.57
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 3,
+      "swap_raw": "[317, 445, 648, 845]",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        317.0,
+        445.0,
+        648.0,
+        845.0
+      ],
+      "swap_bbox": [
+        202.88,
+        213.6,
+        414.72,
+        405.59999999999997
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9367
+    },
+    {
+      "idx": 4579,
+      "image_id": 354444,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000354444.jpg",
+      "width": 494,
+      "height": 640,
+      "orig_expr": "A bird with its wings spread standing on top of the vehicle.",
+      "orig_gt": [
+        28.95,
+        98.38,
+        150.19,
+        246.0
+      ],
+      "orig_pred": [
+        104.728,
+        30.08,
+        393.22400000000005,
+        168.96
+      ],
+      "alt_expr": "the flying seagull",
+      "alt_gt": [
+        103.23,
+        20.65,
+        390.88,
+        170.67000000000002
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [212, 47, 796, 264], \"label\": \"the flying seagull\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        212.0,
+        47.0,
+        796.0,
+        264.0
+      ],
+      "swap_bbox": [
+        104.728,
+        30.08,
+        393.22400000000005,
+        168.96
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.914
+    },
+    {
+      "idx": 4666,
+      "image_id": 142431,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000142431.jpg",
+      "width": 480,
+      "height": 640,
+      "orig_expr": "an xbox video game controller",
+      "orig_gt": [
+        103.01,
+        281.52,
+        310.01,
+        450.43999999999994
+      ],
+      "orig_pred": [
+        9.6,
+        209.92000000000002,
+        191.04000000000002,
+        394.88
+      ],
+      "alt_expr": "Cracked clay in a gentleman's left hand",
+      "alt_gt": [
+        162.34,
+        375.2,
+        417.03999999999996,
+        545.24
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [2, 328, 401, 618], \"label\": \"Cracked clay in a gentleman's left hand\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        2.0,
+        328.0,
+        401.0,
+        618.0
+      ],
+      "swap_bbox": [
+        0.96,
+        209.92000000000002,
+        192.48000000000002,
+        395.52
+      ],
+      "iou_origpred_swappred": 0.9441,
+      "hit_new_gt": false,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.0078
+    },
+    {
+      "idx": 4762,
+      "image_id": 182642,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000182642.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "Back end of motorcycle",
+      "orig_gt": [
+        225.44,
+        26.97,
+        400.18,
+        222.2
+      ],
+      "orig_pred": [
+        26.880000000000003,
+        137.28,
+        570.24,
+        473.76
+      ],
+      "alt_expr": "The motorcycle closest to the camera.",
+      "alt_gt": [
+        34.52,
+        165.03,
+        573.84,
+        474.61
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [57, 286, 893, 987], \"label\": \"The motorcycle closest to the camera.\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        57.0,
+        286.0,
+        893.0,
+        987.0
+      ],
+      "swap_bbox": [
+        36.480000000000004,
+        137.28,
+        571.52,
+        473.76
+      ],
+      "iou_origpred_swappred": 0.98,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9085
+    },
+    {
+      "idx": 4865,
+      "image_id": 154257,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000154257.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "Horse with white strip on face.",
+      "orig_gt": [
+        388.97,
+        225.0,
+        552.4100000000001,
+        416.38
+      ],
+      "orig_pred": [
+        275.2,
+        245.28,
+        417.28000000000003,
+        424.32
+      ],
+      "alt_expr": "The horse on the left closest to the water",
+      "alt_gt": [
+        276.07,
+        245.04,
+        446.33,
+        424.47
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 1,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [430, 511, 652, 884], \"label\": \"The horse on the left closest to the water\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        430.0,
+        511.0,
+        652.0,
+        884.0
+      ],
+      "swap_bbox": [
+        275.2,
+        245.28,
+        417.28000000000003,
+        424.32
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.8234
+    },
+    {
+      "idx": 4876,
+      "image_id": 229825,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000229825.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "A woman wearing a blue and white shirt.",
+      "orig_gt": [
+        2.16,
+        2.16,
+        146.7,
+        375.37
+      ],
+      "orig_pred": [
+        260.47999999999996,
+        0.0,
+        472.32,
+        245.28
+      ],
+      "alt_expr": "a woman in a blue button up shirt",
+      "alt_gt": [
+        263.18,
+        0.41,
+        471.5,
+        242.02
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [407, 0, 739, 521], \"label\": \"a woman in a blue button up shirt\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        407.0,
+        0.0,
+        739.0,
+        521.0
+      ],
+      "swap_bbox": [
+        260.47999999999996,
+        0.0,
+        472.96,
+        250.08
+      ],
+      "iou_origpred_swappred": 0.9779,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9472
+    },
+    {
+      "idx": 4877,
+      "image_id": 229825,
+      "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000229825.jpg",
+      "width": 640,
+      "height": 480,
+      "orig_expr": "a girl blue color t shirt and blue color jeans",
+      "orig_gt": [
+        2.16,
+        2.16,
+        146.7,
+        375.37
+      ],
+      "orig_pred": [
+        260.47999999999996,
+        0.0,
+        472.96,
+        250.08
+      ],
+      "alt_expr": "a woman in a blue button up shirt",
+      "alt_gt": [
+        263.18,
+        0.41,
+        471.5,
+        242.02
+      ],
+      "alt_same_category": true,
+      "n_alternatives": 2,
+      "swap_raw": "```json\n[\n\t{\"bbox_2d\": [407, 0, 739, 521], \"label\": \"a woman in a blue button up shirt\"}\n]\n```",
+      "swap_status": "ok",
+      "swap_bbox_norm": [
+        407.0,
+        0.0,
+        739.0,
+        521.0
+      ],
+      "swap_bbox": [
+        260.47999999999996,
+        0.0,
+        472.96,
+        250.08
+      ],
+      "iou_origpred_swappred": 1.0,
+      "hit_new_gt": true,
+      "hit_orig_gt": false,
+      "iou_with_alt_gt": 0.9472
+    }
+  ]
+}

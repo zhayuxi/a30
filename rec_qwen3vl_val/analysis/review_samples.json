@@ -1,0 +1,2259 @@
+[
+  {
+    "idx": 4170,
+    "image_id": 17962,
+    "ref_id": 42994,
+    "sent_id": 98681,
+    "expression": "A red backpack is worn by a person going skiing.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000017962.jpg",
+    "width": 640,
+    "height": 480,
+    "parse_status": "ok",
+    "iou": 0.2035,
+    "gt_bbox": [
+      523.15,
+      191.67,
+      633.17,
+      342.67999999999995
+    ],
+    "pred_bbox": [
+      352.64000000000004,
+      189.60000000000002,
+      640.0,
+      473.76
+    ],
+    "n_candidates": 0,
+    "n_distractors": 0,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": {
+      "area_ratio": 4.915,
+      "coverage": 1.0,
+      "precision": 0.203
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-high-coverage",
+    "slot": "verdict",
+    "review_group": "D-high-coverage",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 2670,
+    "image_id": 366956,
+    "ref_id": 29723,
+    "sent_id": 64352,
+    "expression": "A zebra stares to the right of its companion.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000366956.jpg",
+    "width": 640,
+    "height": 426,
+    "parse_status": "ok",
+    "iou": 0.3976,
+    "gt_bbox": [
+      362.15,
+      41.07,
+      598.5,
+      221.19
+    ],
+    "pred_bbox": [
+      359.04,
+      42.6,
+      638.72,
+      420.888
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.4419,
+    "distractor": {
+      "ann_id": 589864,
+      "category_id": 24,
+      "same_category": true,
+      "bbox": [
+        160.83,
+        176.14,
+        640.0,
+        420.26
+      ],
+      "iou_with_gt": 0.0715,
+      "high_overlap": false,
+      "iou_with_pred": 0.4419
+    },
+    "geometry": {
+      "area_ratio": 2.485,
+      "coverage": 0.992,
+      "precision": 0.399
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-high-coverage",
+    "slot": "verdict",
+    "review_group": "D-high-coverage",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 1285,
+    "image_id": 309,
+    "ref_id": 17115,
+    "sent_id": 31561,
+    "expression": "The legs of a teddy bear laying on some grass.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000000309.jpg",
+    "width": 600,
+    "height": 600,
+    "parse_status": "ok",
+    "iou": 0.3353,
+    "gt_bbox": [
+      73.1,
+      235.33,
+      194.51999999999998,
+      493.35
+    ],
+    "pred_bbox": [
+      72.0,
+      211.79999999999998,
+      392.40000000000003,
+      503.4
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.3068,
+    "distractor": {
+      "ann_id": 1161269,
+      "category_id": 88,
+      "same_category": true,
+      "bbox": [
+        153.18,
+        213.25,
+        287.75,
+        426.27
+      ],
+      "iou_with_gt": 0.1515,
+      "high_overlap": false,
+      "iou_with_pred": 0.3068
+    },
+    "geometry": {
+      "area_ratio": 2.982,
+      "coverage": 1.0,
+      "precision": 0.335
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-high-coverage",
+    "slot": "verdict",
+    "review_group": "D-high-coverage",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 2285,
+    "image_id": 184224,
+    "ref_id": 26106,
+    "sent_id": 54875,
+    "expression": "a unbrella held my a woman",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000184224.jpg",
+    "width": 281,
+    "height": 446,
+    "parse_status": "ok",
+    "iou": 0.4291,
+    "gt_bbox": [
+      60.85,
+      0.04,
+      265.46000000000004,
+      88.16000000000001
+    ],
+    "pred_bbox": [
+      60.977,
+      0.0,
+      266.95,
+      203.822
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.0,
+    "distractor": {
+      "ann_id": 285610,
+      "category_id": 28,
+      "same_category": true,
+      "bbox": [
+        18.48,
+        280.93,
+        153.26,
+        339.48
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.0
+    },
+    "geometry": {
+      "area_ratio": 2.328,
+      "coverage": 0.999,
+      "precision": 0.429
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-high-coverage",
+    "slot": "verdict",
+    "review_group": "D-high-coverage",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 2773,
+    "image_id": 100611,
+    "ref_id": 30610,
+    "sent_id": 66635,
+    "expression": "A lady sitting next to a toddler wiping her mouth.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000100611.jpg",
+    "width": 480,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.3627,
+    "gt_bbox": [
+      191.46,
+      38.59,
+      306.02,
+      203.86
+    ],
+    "pred_bbox": [
+      170.39999999999998,
+      36.480000000000004,
+      309.6,
+      411.52
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.0782,
+    "distractor": {
+      "ann_id": 483527,
+      "category_id": 1,
+      "same_category": true,
+      "bbox": [
+        82.51,
+        233.21,
+        200.22,
+        411.26
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.0782
+    },
+    "geometry": {
+      "area_ratio": 2.757,
+      "coverage": 1.0,
+      "precision": 0.363
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-high-coverage",
+    "slot": "verdict",
+    "review_group": "D-high-coverage",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 432,
+    "image_id": 83968,
+    "ref_id": 9030,
+    "sent_id": 10368,
+    "expression": "couch facing the fire place",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000083968.jpg",
+    "width": 640,
+    "height": 323,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      393.16,
+      199.36,
+      536.25,
+      319.53000000000003
+    ],
+    "pred_bbox": [
+      227.83999999999997,
+      196.061,
+      361.59999999999997,
+      261.63
+    ],
+    "n_candidates": 0,
+    "n_distractors": 0,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": {
+      "area_ratio": 0.51,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-low-coverage",
+    "slot": "verdict",
+    "review_group": "D-low-coverage",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category-unannotated",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 2208,
+    "image_id": 72396,
+    "ref_id": 25306,
+    "sent_id": 52785,
+    "expression": "the speaker behind the laptop.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000072396.jpg",
+    "width": 640,
+    "height": 480,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      207.48,
+      104.0,
+      340.29999999999995,
+      272.91999999999996
+    ],
+    "pred_bbox": [
+      465.91999999999996,
+      88.8,
+      510.72,
+      171.35999999999999
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.0,
+    "distractor": {
+      "ann_id": 499781,
+      "category_id": 1,
+      "same_category": true,
+      "bbox": [
+        515.76,
+        91.29,
+        640.0,
+        470.52
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.0
+    },
+    "geometry": {
+      "area_ratio": 0.165,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-low-coverage",
+    "slot": "verdict",
+    "review_group": "D-low-coverage",
+    "verdict": "ambiguous",
+    "extent_or_type": "word-sense",
+    "plausible_alternative": true,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 3127,
+    "image_id": 320721,
+    "ref_id": 33448,
+    "sent_id": 74113,
+    "expression": "the middle bicycle",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000320721.jpg",
+    "width": 640,
+    "height": 427,
+    "parse_status": "ok",
+    "iou": 0.2952,
+    "gt_bbox": [
+      88.41,
+      92.27,
+      267.25,
+      422.81
+    ],
+    "pred_bbox": [
+      177.92000000000002,
+      84.546,
+      377.59999999999997,
+      407.78499999999997
+    ],
+    "n_candidates": 0,
+    "n_distractors": 0,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": {
+      "area_ratio": 1.092,
+      "coverage": 0.477,
+      "precision": 0.437
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-low-coverage",
+    "slot": "verdict",
+    "review_group": "D-low-coverage",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category",
+    "plausible_alternative": "uncertain",
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 397,
+    "image_id": 20291,
+    "ref_id": 8742,
+    "sent_id": 9656,
+    "expression": "The clear wine glass with the lower level of wine",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000020291.jpg",
+    "width": 427,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      134.65,
+      453.82,
+      237.71,
+      631.69
+    ],
+    "pred_bbox": [
+      322.385,
+      449.91999999999996,
+      421.876,
+      638.72
+    ],
+    "n_candidates": 0,
+    "n_distractors": 0,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": {
+      "area_ratio": 1.025,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-low-coverage",
+    "slot": "verdict",
+    "review_group": "D-low-coverage",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category",
+    "plausible_alternative": "uncertain",
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 751,
+    "image_id": 377019,
+    "ref_id": 12109,
+    "sent_id": 18355,
+    "expression": "A white flower sofa",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000377019.jpg",
+    "width": 500,
+    "height": 375,
+    "parse_status": "ok",
+    "iou": 0.0573,
+    "gt_bbox": [
+      3.22,
+      296.94,
+      140.83,
+      370.17
+    ],
+    "pred_bbox": [
+      0.0,
+      207.00000000000003,
+      63.5,
+      312.0
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.0,
+    "distractor": {
+      "ann_id": 195187,
+      "category_id": 1,
+      "same_category": false,
+      "bbox": [
+        324.66,
+        112.5,
+        392.62,
+        369.21
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.0
+    },
+    "geometry": {
+      "area_ratio": 0.662,
+      "coverage": 0.09,
+      "precision": 0.136
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-low-coverage",
+    "slot": "verdict",
+    "review_group": "D-low-coverage",
+    "verdict": "wrong-instance",
+    "extent_or_type": "adjacent-object",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 3163,
+    "image_id": 496732,
+    "ref_id": 33829,
+    "sent_id": 75097,
+    "expression": "a green bench with a older man sitting on it eaating a sandwich",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000496732.jpg",
+    "width": 640,
+    "height": 480,
+    "parse_status": "ok",
+    "iou": 0.1974,
+    "gt_bbox": [
+      516.25,
+      278.13,
+      638.75,
+      471.88
+    ],
+    "pred_bbox": [
+      96.64,
+      251.04000000000002,
+      638.72,
+      472.8
+    ],
+    "n_candidates": 4,
+    "n_distractors": 4,
+    "max_dist_iou": 0.5643,
+    "distractor": {
+      "ann_id": 422012,
+      "category_id": 1,
+      "same_category": false,
+      "bbox": [
+        108.94,
+        120.81,
+        581.39,
+        468.13
+      ],
+      "iou_with_gt": 0.0705,
+      "high_overlap": false,
+      "iou_with_pred": 0.5643
+    },
+    "geometry": {
+      "area_ratio": 5.065,
+      "coverage": 1.0,
+      "precision": 0.197
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-loose",
+    "slot": "verdict",
+    "review_group": "B",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 497,
+    "image_id": 475980,
+    "ref_id": 9886,
+    "sent_id": 12609,
+    "expression": "The couch on the wall in front of the American flag.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000475980.jpg",
+    "width": 375,
+    "height": 500,
+    "parse_status": "ok",
+    "iou": 0.1962,
+    "gt_bbox": [
+      254.84,
+      163.44,
+      375.0,
+      368.82
+    ],
+    "pred_bbox": [
+      2.25,
+      156.5,
+      375.0,
+      494.0
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.5377,
+    "distractor": {
+      "ann_id": 115697,
+      "category_id": 63,
+      "same_category": true,
+      "bbox": [
+        0.0,
+        226.88,
+        259.41,
+        499.2
+      ],
+      "iou_with_gt": 0.0069,
+      "high_overlap": false,
+      "iou_with_pred": 0.5377
+    },
+    "geometry": {
+      "area_ratio": 5.098,
+      "coverage": 1.0,
+      "precision": 0.196
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-loose",
+    "slot": "verdict",
+    "review_group": "B",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 313,
+    "image_id": 517095,
+    "ref_id": 8038,
+    "sent_id": 7822,
+    "expression": "a chestnut horse with a white stripe down its face",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000517095.jpg",
+    "width": 640,
+    "height": 480,
+    "parse_status": "ok",
+    "iou": 0.2693,
+    "gt_bbox": [
+      186.85,
+      149.37,
+      385.5,
+      345.88
+    ],
+    "pred_bbox": [
+      102.4,
+      144.0,
+      264.32,
+      346.08
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.8416,
+    "distractor": {
+      "ann_id": 59554,
+      "category_id": 19,
+      "same_category": true,
+      "bbox": [
+        104.48,
+        134.41,
+        247.96,
+        343.99
+      ],
+      "iou_with_gt": 0.2079,
+      "high_overlap": false,
+      "iou_with_pred": 0.8416
+    },
+    "geometry": {
+      "area_ratio": 0.838,
+      "coverage": 0.39,
+      "precision": 0.465
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "verdict",
+    "review_group": "B",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 4394,
+    "image_id": 26421,
+    "ref_id": 45098,
+    "sent_id": 104051,
+    "expression": "The zebra back in the bushes.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000026421.jpg",
+    "width": 640,
+    "height": 427,
+    "parse_status": "ok",
+    "iou": 0.081,
+    "gt_bbox": [
+      185.14,
+      177.56,
+      369.15999999999997,
+      271.74
+    ],
+    "pred_bbox": [
+      295.04,
+      193.00400000000002,
+      565.76,
+      416.752
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.9767,
+    "distractor": {
+      "ann_id": 591422,
+      "category_id": 24,
+      "same_category": true,
+      "bbox": [
+        295.54,
+        195.46,
+        567.09,
+        418.07
+      ],
+      "iou_with_gt": 0.0778,
+      "high_overlap": false,
+      "iou_with_pred": 0.9767
+    },
+    "geometry": {
+      "area_ratio": 3.495,
+      "coverage": 0.337,
+      "precision": 0.096
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "verdict",
+    "review_group": "B",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category+too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 338,
+    "image_id": 171478,
+    "ref_id": 8264,
+    "sent_id": 8425,
+    "expression": "The plane directly above the smoke trail.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000171478.jpg",
+    "width": 640,
+    "height": 427,
+    "parse_status": "ok",
+    "iou": 0.0093,
+    "gt_bbox": [
+      485.53,
+      68.37,
+      640.0,
+      218.06
+    ],
+    "pred_bbox": [
+      245.76,
+      156.709,
+      494.08000000000004,
+      291.641
+    ],
+    "n_candidates": 3,
+    "n_distractors": 3,
+    "max_dist_iou": 0.9284,
+    "distractor": {
+      "ann_id": 160441,
+      "category_id": 5,
+      "same_category": true,
+      "bbox": [
+        249.08,
+        158.2,
+        490.47,
+        287.07
+      ],
+      "iou_with_gt": 0.0055,
+      "high_overlap": false,
+      "iou_with_pred": 0.9284
+    },
+    "geometry": {
+      "area_ratio": 1.449,
+      "coverage": 0.023,
+      "precision": 0.016
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "verdict",
+    "review_group": "B",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 1312,
+    "image_id": 566319,
+    "ref_id": 17434,
+    "sent_id": 32410,
+    "expression": "the left pot in the right hand picture",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000566319.jpg",
+    "width": 640,
+    "height": 480,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      0.53,
+      136.46,
+      142.25,
+      333.04
+    ],
+    "pred_bbox": [
+      172.16000000000003,
+      177.6,
+      321.28,
+      368.16
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.943,
+    "distractor": {
+      "ann_id": 20286,
+      "category_id": 64,
+      "same_category": true,
+      "bbox": [
+        170.43,
+        175.82,
+        326.83,
+        367.82
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.943
+    },
+    "geometry": {
+      "area_ratio": 1.02,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "verdict",
+    "review_group": "B",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 411,
+    "image_id": 283573,
+    "ref_id": 8845,
+    "sent_id": 9929,
+    "expression": "BOY KEEPING FOR THE RUBY GAME",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000283573.jpg",
+    "width": 480,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      376.81,
+      206.66,
+      480.0,
+      458.35
+    ],
+    "pred_bbox": [
+      144.0,
+      91.52,
+      369.6,
+      480.0
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.9704,
+    "distractor": {
+      "ann_id": 488723,
+      "category_id": 1,
+      "same_category": true,
+      "bbox": [
+        145.67,
+        90.69,
+        366.49,
+        477.48
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.9704
+    },
+    "geometry": {
+      "area_ratio": 3.374,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "verdict",
+    "review_group": "B",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category",
+    "plausible_alternative": "uncertain",
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 3121,
+    "image_id": 155549,
+    "ref_id": 33429,
+    "sent_id": 74051,
+    "expression": "a brown sofa in front of the television beside the wall",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000155549.jpg",
+    "width": 640,
+    "height": 425,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      371.19,
+      234.39,
+      529.88,
+      416.78999999999996
+    ],
+    "pred_bbox": [
+      118.4,
+      318.75,
+      305.28,
+      419.9
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.9071,
+    "distractor": {
+      "ann_id": 116846,
+      "category_id": 63,
+      "same_category": true,
+      "bbox": [
+        122.64,
+        320.19,
+        302.97,
+        425.0
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.9071
+    },
+    "geometry": {
+      "area_ratio": 0.653,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "verdict",
+    "review_group": "B",
+    "verdict": "wrong-instance",
+    "extent_or_type": "same-category",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 1244,
+    "image_id": 458751,
+    "ref_id": 16696,
+    "sent_id": 30499,
+    "expression": "A blue fire hydrant on a street",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000458751.jpg",
+    "width": 592,
+    "height": 576,
+    "parse_status": "ok",
+    "iou": 0.4735,
+    "gt_bbox": [
+      140.3,
+      94.97,
+      284.85,
+      284.33000000000004
+    ],
+    "pred_bbox": [
+      95.312,
+      8.64,
+      303.104,
+      286.848
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.0,
+    "distractor": {
+      "ann_id": 417845,
+      "category_id": 11,
+      "same_category": true,
+      "bbox": [
+        144.65,
+        364.97,
+        286.71,
+        561.28
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.0
+    },
+    "geometry": {
+      "area_ratio": 2.112,
+      "coverage": 1.0,
+      "precision": 0.473
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "verdict",
+    "review_group": "C",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 1033,
+    "image_id": 467760,
+    "ref_id": 14299,
+    "sent_id": 24103,
+    "expression": "Zebra with the shorter of tails.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000467760.jpg",
+    "width": 640,
+    "height": 426,
+    "parse_status": "ok",
+    "iou": 0.351,
+    "gt_bbox": [
+      256.56,
+      177.1,
+      442.27,
+      294.85
+    ],
+    "pred_bbox": [
+      172.16000000000003,
+      177.642,
+      353.92,
+      290.958
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.9521,
+    "distractor": {
+      "ann_id": 590663,
+      "category_id": 24,
+      "same_category": true,
+      "bbox": [
+        169.04,
+        178.08,
+        355.72,
+        293.09
+      ],
+      "iou_with_gt": 0.3571,
+      "high_overlap": false,
+      "iou_with_pred": 0.9521
+    },
+    "geometry": {
+      "area_ratio": 0.942,
+      "coverage": 0.505,
+      "precision": 0.536
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": true,
+    "b_prime_any": true,
+    "slot": "verdict",
+    "review_group": "C",
+    "verdict": "ambiguous",
+    "extent_or_type": "same-category",
+    "plausible_alternative": "uncertain",
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 4012,
+    "image_id": 19874,
+    "ref_id": 41352,
+    "sent_id": 94517,
+    "expression": "Black car that is behind the green car.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000019874.jpg",
+    "width": 480,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.1162,
+    "gt_bbox": [
+      185.31,
+      164.74,
+      479.84,
+      295.89
+    ],
+    "pred_bbox": [
+      108.0,
+      165.12,
+      263.04,
+      230.39999999999998
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.1523,
+    "distractor": {
+      "ann_id": 1784540,
+      "category_id": 3,
+      "same_category": true,
+      "bbox": [
+        1.09,
+        182.63,
+        186.28,
+        280.72
+      ],
+      "iou_with_gt": 0.0017,
+      "high_overlap": false,
+      "iou_with_pred": 0.1523
+    },
+    "geometry": {
+      "area_ratio": 0.262,
+      "coverage": 0.131,
+      "precision": 0.501
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": true,
+    "slot": "verdict",
+    "review_group": "C",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "partial",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 3736,
+    "image_id": 255016,
+    "ref_id": 39167,
+    "sent_id": 88943,
+    "expression": "A woman in a light blue shirt-dress wearing a large crocheted looking backpack.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000255016.jpg",
+    "width": 640,
+    "height": 480,
+    "parse_status": "ok",
+    "iou": 0.3736,
+    "gt_bbox": [
+      0.77,
+      85.5,
+      78.47999999999999,
+      336.62
+    ],
+    "pred_bbox": [
+      0.0,
+      59.519999999999996,
+      126.08000000000001,
+      473.76
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.0,
+    "distractor": {
+      "ann_id": 488832,
+      "category_id": 1,
+      "same_category": true,
+      "bbox": [
+        549.03,
+        207.1,
+        640.0,
+        471.37
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.0
+    },
+    "geometry": {
+      "area_ratio": 2.676,
+      "coverage": 1.0,
+      "precision": 0.374
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "verdict",
+    "review_group": "C",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 986,
+    "image_id": 194685,
+    "ref_id": 13923,
+    "sent_id": 23110,
+    "expression": "the person and their blanket on the bottom bunk",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000194685.jpg",
+    "width": 612,
+    "height": 612,
+    "parse_status": "ok",
+    "iou": 0.4497,
+    "gt_bbox": [
+      82.25,
+      353.1,
+      272.49,
+      455.04
+    ],
+    "pred_bbox": [
+      84.456,
+      298.044,
+      270.504,
+      424.72799999999995
+    ],
+    "n_candidates": 0,
+    "n_distractors": 0,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": {
+      "area_ratio": 1.215,
+      "coverage": 0.687,
+      "precision": 0.565
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "verdict",
+    "review_group": "C",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "offset",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 1532,
+    "image_id": 223023,
+    "ref_id": 19573,
+    "sent_id": 37946,
+    "expression": "A white toilet next to a bidet",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000223023.jpg",
+    "width": 640,
+    "height": 426,
+    "parse_status": "ok",
+    "iou": 0.4813,
+    "gt_bbox": [
+      140.72,
+      67.01,
+      310.16999999999996,
+      420.26
+    ],
+    "pred_bbox": [
+      170.24,
+      110.76,
+      283.52,
+      365.082
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.0,
+    "distractor": {
+      "ann_id": 2139862,
+      "category_id": 81,
+      "same_category": false,
+      "bbox": [
+        0.0,
+        166.95,
+        129.13,
+        357.68
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.0
+    },
+    "geometry": {
+      "area_ratio": 0.481,
+      "coverage": 0.481,
+      "precision": 1.0
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "verdict",
+    "review_group": "C",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "partial",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 1562,
+    "image_id": 28281,
+    "ref_id": 19805,
+    "sent_id": 38586,
+    "expression": "a blackcolour chair",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000028281.jpg",
+    "width": 480,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.2967,
+    "gt_bbox": [
+      384.83,
+      236.65,
+      480.0,
+      458.69
+    ],
+    "pred_bbox": [
+      290.4,
+      235.51999999999998,
+      480.0,
+      611.1999999999999
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.3972,
+    "distractor": {
+      "ann_id": 2192172,
+      "category_id": 62,
+      "same_category": true,
+      "bbox": [
+        314.53,
+        341.08,
+        423.91,
+        640.0
+      ],
+      "iou_with_gt": 0.0934,
+      "high_overlap": false,
+      "iou_with_pred": 0.3972
+    },
+    "geometry": {
+      "area_ratio": 3.371,
+      "coverage": 1.0,
+      "precision": 0.297
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": true,
+    "slot": "verdict",
+    "review_group": "C",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "too-large",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 2722,
+    "image_id": 15190,
+    "ref_id": 30146,
+    "sent_id": 65407,
+    "expression": "The elephant to the far left in front of the people.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000015190.jpg",
+    "width": 480,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.287,
+    "gt_bbox": [
+      98.32,
+      63.62,
+      241.75,
+      226.27
+    ],
+    "pred_bbox": [
+      152.16,
+      62.72,
+      233.76,
+      145.92000000000002
+    ],
+    "n_candidates": 3,
+    "n_distractors": 3,
+    "max_dist_iou": 0.0393,
+    "distractor": {
+      "ann_id": 1724965,
+      "category_id": 1,
+      "same_category": false,
+      "bbox": [
+        0.0,
+        16.69,
+        180.1,
+        320.54
+      ],
+      "iou_with_gt": 0.2054,
+      "high_overlap": false,
+      "iou_with_pred": 0.0393
+    },
+    "geometry": {
+      "area_ratio": 0.291,
+      "coverage": 0.288,
+      "precision": 0.989
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "verdict",
+    "review_group": "C",
+    "verdict": "correct-instance-bad-extent",
+    "extent_or_type": "partial",
+    "plausible_alternative": false,
+    "verdict_basis": "image"
+  },
+  {
+    "idx": 4164,
+    "image_id": 28988,
+    "ref_id": 42878,
+    "sent_id": 98390,
+    "expression": "ear of an animal not in the picture",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000028988.jpg",
+    "width": 640,
+    "height": 640,
+    "parse_status": "unparsable",
+    "iou": 0.0,
+    "gt_bbox": [
+      1.44,
+      463.1,
+      186.97,
+      629.9300000000001
+    ],
+    "pred_bbox": null,
+    "n_candidates": 1,
+    "bucket": "A",
+    "a_subclass": "natural-language-refusal",
+    "n_distractors": 1,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": null,
+    "slot": "display",
+    "review_group": "A"
+  },
+  {
+    "idx": 1269,
+    "image_id": 534155,
+    "ref_id": 17033,
+    "sent_id": 31352,
+    "expression": "The bottom of the silver and yellow plane on the right",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000534155.jpg",
+    "width": 640,
+    "height": 360,
+    "parse_status": "unparsable",
+    "iou": 0.0,
+    "gt_bbox": [
+      522.33,
+      1.86,
+      640.0,
+      149.75
+    ],
+    "pred_bbox": null,
+    "n_candidates": 1,
+    "bucket": "A",
+    "a_subclass": "natural-language-refusal",
+    "n_distractors": 1,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": null,
+    "slot": "display",
+    "review_group": "A"
+  },
+  {
+    "idx": 3511,
+    "image_id": 554706,
+    "ref_id": 37015,
+    "sent_id": 83361,
+    "expression": "a hotdog with nothing on it",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000554706.jpg",
+    "width": 500,
+    "height": 375,
+    "parse_status": "unparsable",
+    "iou": 0.0,
+    "gt_bbox": [
+      237.35,
+      94.41,
+      397.06,
+      210.88
+    ],
+    "pred_bbox": null,
+    "n_candidates": 3,
+    "bucket": "A",
+    "a_subclass": "natural-language-refusal",
+    "n_distractors": 3,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": null,
+    "slot": "display",
+    "review_group": "A"
+  },
+  {
+    "idx": 1563,
+    "image_id": 322411,
+    "ref_id": 19826,
+    "sent_id": 38636,
+    "expression": "A bowl of onion cooked broccoli and tomatoes sitting next to other food in bowls.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000322411.jpg",
+    "width": 500,
+    "height": 375,
+    "parse_status": "unparsable",
+    "iou": 0.0,
+    "gt_bbox": [
+      114.61,
+      0.0,
+      321.91,
+      195.51
+    ],
+    "pred_bbox": null,
+    "n_candidates": 3,
+    "bucket": "A",
+    "a_subclass": "natural-language-refusal",
+    "n_distractors": 3,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": null,
+    "slot": "display",
+    "review_group": "A"
+  },
+  {
+    "idx": 3310,
+    "image_id": 358289,
+    "ref_id": 35162,
+    "sent_id": 78496,
+    "expression": "PASSPORT APPLICATION AIR BUS RUNNING THE ROAD",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000358289.jpg",
+    "width": 640,
+    "height": 427,
+    "parse_status": "unparsable",
+    "iou": 0.0,
+    "gt_bbox": [
+      220.15,
+      63.13,
+      640.0,
+      271.73
+    ],
+    "pred_bbox": null,
+    "n_candidates": 1,
+    "bucket": "A",
+    "a_subclass": "natural-language-refusal",
+    "n_distractors": 1,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": null,
+    "slot": "display",
+    "review_group": "A"
+  },
+  {
+    "idx": 408,
+    "image_id": 535666,
+    "ref_id": 8807,
+    "sent_id": 9821,
+    "expression": "A woman waring a black dress and sitting in front of a table",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000535666.jpg",
+    "width": 640,
+    "height": 427,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      0.0,
+      239.86,
+      139.47,
+      421.36
+    ],
+    "pred_bbox": [
+      538.88,
+      187.88,
+      640.0,
+      421.876
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.9222,
+    "distractor": {
+      "ann_id": 1693531,
+      "category_id": 1,
+      "same_category": true,
+      "bbox": [
+        543.84,
+        191.67,
+        640.0,
+        425.43
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.9222
+    },
+    "geometry": {
+      "area_ratio": 0.935,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "display",
+    "review_group": "B"
+  },
+  {
+    "idx": 1047,
+    "image_id": 459201,
+    "ref_id": 14408,
+    "sent_id": 24366,
+    "expression": "A zebra with its head obscured between two other zebras.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000459201.jpg",
+    "width": 500,
+    "height": 348,
+    "parse_status": "ok",
+    "iou": 0.2195,
+    "gt_bbox": [
+      44.64,
+      84.85,
+      170.15,
+      290.78999999999996
+    ],
+    "pred_bbox": [
+      101.0,
+      100.91999999999999,
+      313.5,
+      322.596
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.9244,
+    "distractor": {
+      "ann_id": 590301,
+      "category_id": 24,
+      "same_category": true,
+      "bbox": [
+        107.76,
+        101.43,
+        320.09,
+        319.53
+      ],
+      "iou_with_gt": 0.1958,
+      "high_overlap": false,
+      "iou_with_pred": 0.9244
+    },
+    "geometry": {
+      "area_ratio": 1.822,
+      "coverage": 0.508,
+      "precision": 0.279
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-loose",
+    "slot": "display",
+    "review_group": "B"
+  },
+  {
+    "idx": 2971,
+    "image_id": 131030,
+    "ref_id": 32266,
+    "sent_id": 70978,
+    "expression": "Man next to wall in dark shirt and dark hair facing away.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000131030.jpg",
+    "width": 480,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.1919,
+    "gt_bbox": [
+      101.94,
+      80.94,
+      193.94,
+      281.14
+    ],
+    "pred_bbox": [
+      99.83999999999999,
+      30.72,
+      417.6,
+      332.8
+    ],
+    "n_candidates": 3,
+    "n_distractors": 3,
+    "max_dist_iou": 0.9297,
+    "distractor": {
+      "ann_id": 428628,
+      "category_id": 1,
+      "same_category": true,
+      "bbox": [
+        117.93,
+        30.3,
+        414.2,
+        332.32
+      ],
+      "iou_with_gt": 0.1642,
+      "high_overlap": false,
+      "iou_with_pred": 0.9297
+    },
+    "geometry": {
+      "area_ratio": 5.212,
+      "coverage": 1.0,
+      "precision": 0.192
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-loose",
+    "slot": "display",
+    "review_group": "B"
+  },
+  {
+    "idx": 2911,
+    "image_id": 171484,
+    "ref_id": 31854,
+    "sent_id": 69877,
+    "expression": "A dark brown and white giraffe facing to the right.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000171484.jpg",
+    "width": 640,
+    "height": 386,
+    "parse_status": "ok",
+    "iou": 0.1038,
+    "gt_bbox": [
+      479.78,
+      128.38,
+      627.14,
+      336.56
+    ],
+    "pred_bbox": [
+      413.44,
+      68.708,
+      504.96000000000004,
+      342.382
+    ],
+    "n_candidates": 3,
+    "n_distractors": 3,
+    "max_dist_iou": 0.9606,
+    "distractor": {
+      "ann_id": 597940,
+      "category_id": 25,
+      "same_category": true,
+      "bbox": [
+        412.7,
+        66.06,
+        503.7,
+        344.84
+      ],
+      "iou_with_gt": 0.0975,
+      "high_overlap": false,
+      "iou_with_pred": 0.9606
+    },
+    "geometry": {
+      "area_ratio": 0.816,
+      "coverage": 0.171,
+      "precision": 0.209
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "display",
+    "review_group": "B"
+  },
+  {
+    "idx": 2169,
+    "image_id": 37122,
+    "ref_id": 24955,
+    "sent_id": 51901,
+    "expression": "A PIGEON FLYING SECOND POSITION WITH ANOTHER ONE",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000037122.jpg",
+    "width": 640,
+    "height": 358,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      142.75,
+      183.81,
+      246.98000000000002,
+      318.42
+    ],
+    "pred_bbox": [
+      418.56,
+      46.54,
+      627.2,
+      238.07000000000002
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.9864,
+    "distractor": {
+      "ann_id": 37568,
+      "category_id": 16,
+      "same_category": true,
+      "bbox": [
+        417.28,
+        46.19,
+        628.23,
+        237.9
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.9864
+    },
+    "geometry": {
+      "area_ratio": 2.848,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "B",
+    "b_subgroup": "B-tight",
+    "slot": "display",
+    "review_group": "B"
+  },
+  {
+    "idx": 2949,
+    "image_id": 417276,
+    "ref_id": 32094,
+    "sent_id": 70498,
+    "expression": "Chair with visible back.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000417276.jpg",
+    "width": 425,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.4416,
+    "gt_bbox": [
+      225.72,
+      485.85,
+      425.0,
+      640.0
+    ],
+    "pred_bbox": [
+      325.975,
+      449.91999999999996,
+      425.0,
+      638.72
+    ],
+    "n_candidates": 0,
+    "n_distractors": 0,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": {
+      "area_ratio": 0.609,
+      "coverage": 0.493,
+      "precision": 0.81
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "display",
+    "review_group": "C"
+  },
+  {
+    "idx": 3203,
+    "image_id": 106660,
+    "ref_id": 34104,
+    "sent_id": 75830,
+    "expression": "A brown pot with a plant growing out of it.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000106660.jpg",
+    "width": 480,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.1764,
+    "gt_bbox": [
+      0.0,
+      257.24,
+      137.45,
+      539.3
+    ],
+    "pred_bbox": [
+      0.0,
+      429.44000000000005,
+      99.83999999999999,
+      497.92
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.0,
+    "distractor": {
+      "ann_id": 1156050,
+      "category_id": 86,
+      "same_category": false,
+      "bbox": [
+        127.43,
+        302.24,
+        213.33,
+        549.94
+      ],
+      "iou_with_gt": 0.0412,
+      "high_overlap": false,
+      "iou_with_pred": 0.0
+    },
+    "geometry": {
+      "area_ratio": 0.176,
+      "coverage": 0.176,
+      "precision": 1.0
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "display",
+    "review_group": "C"
+  },
+  {
+    "idx": 4151,
+    "image_id": 332158,
+    "ref_id": 42733,
+    "sent_id": 98019,
+    "expression": "A green couch with a person sitting on it",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000332158.jpg",
+    "width": 640,
+    "height": 427,
+    "parse_status": "ok",
+    "iou": 0.491,
+    "gt_bbox": [
+      91.63,
+      0.0,
+      193.33999999999997,
+      142.76
+    ],
+    "pred_bbox": [
+      93.44,
+      0.0,
+      292.48,
+      139.202
+    ],
+    "n_candidates": 0,
+    "n_distractors": 0,
+    "max_dist_iou": null,
+    "distractor": null,
+    "geometry": {
+      "area_ratio": 1.908,
+      "coverage": 0.958,
+      "precision": 0.502
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "display",
+    "review_group": "C"
+  },
+  {
+    "idx": 4739,
+    "image_id": 291493,
+    "ref_id": 48485,
+    "sent_id": 73614,
+    "expression": "The shaded area to the bottom left of the plate.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000291493.jpg",
+    "width": 640,
+    "height": 480,
+    "parse_status": "ok",
+    "iou": 0.3039,
+    "gt_bbox": [
+      0.0,
+      374.11,
+      156.4,
+      475.51
+    ],
+    "pred_bbox": [
+      0.0,
+      296.64,
+      288.0,
+      473.76
+    ],
+    "n_candidates": 3,
+    "n_distractors": 3,
+    "max_dist_iou": 0.0761,
+    "distractor": {
+      "ann_id": 310339,
+      "category_id": 54,
+      "same_category": false,
+      "bbox": [
+        217.4,
+        113.65,
+        528.43,
+        453.74
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.0761
+    },
+    "geometry": {
+      "area_ratio": 3.217,
+      "coverage": 0.983,
+      "precision": 0.306
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "display",
+    "review_group": "C"
+  },
+  {
+    "idx": 4793,
+    "image_id": 87522,
+    "ref_id": 48895,
+    "sent_id": 82676,
+    "expression": "Right hand of person with banana hat on",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000087522.jpg",
+    "width": 480,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.487,
+    "gt_bbox": [
+      1.5,
+      177.86,
+      131.9,
+      621.51
+    ],
+    "pred_bbox": [
+      0.0,
+      174.72000000000003,
+      137.28,
+      401.28
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.1144,
+    "distractor": {
+      "ann_id": 1044277,
+      "category_id": 52,
+      "same_category": false,
+      "bbox": [
+        90.75,
+        89.5,
+        277.51,
+        351.13
+      ],
+      "iou_with_gt": 0.0716,
+      "high_overlap": false,
+      "iou_with_pred": 0.1144
+    },
+    "geometry": {
+      "area_ratio": 0.538,
+      "coverage": 0.504,
+      "precision": 0.937
+    },
+    "center_in_gt": true,
+    "bucket": "C",
+    "b_prime_strong": false,
+    "b_prime_any": false,
+    "slot": "display",
+    "review_group": "C"
+  },
+  {
+    "idx": 4755,
+    "image_id": 310457,
+    "ref_id": 48590,
+    "sent_id": 76014,
+    "expression": "a brown leather chair",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000310457.jpg",
+    "width": 640,
+    "height": 426,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      505.19,
+      0.38,
+      639.54,
+      241.54
+    ],
+    "pred_bbox": [
+      106.24000000000001,
+      369.342,
+      172.8,
+      426.0
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.0149,
+    "distractor": {
+      "ann_id": 516558,
+      "category_id": 1,
+      "same_category": false,
+      "bbox": [
+        79.43,
+        72.76,
+        610.44,
+        409.71
+      ],
+      "iou_with_gt": 0.0918,
+      "high_overlap": false,
+      "iou_with_pred": 0.0149
+    },
+    "geometry": {
+      "area_ratio": 0.116,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-low-coverage",
+    "slot": "display",
+    "review_group": "D"
+  },
+  {
+    "idx": 496,
+    "image_id": 475980,
+    "ref_id": 9886,
+    "sent_id": 12608,
+    "expression": "overstuffed leather tan sofa against the wall with the american flag on it",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000475980.jpg",
+    "width": 375,
+    "height": 500,
+    "parse_status": "ok",
+    "iou": 0.3044,
+    "gt_bbox": [
+      254.84,
+      163.44,
+      375.0,
+      368.82
+    ],
+    "pred_bbox": [
+      2.25,
+      156.5,
+      375.0,
+      374.0
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.3322,
+    "distractor": {
+      "ann_id": 115697,
+      "category_id": 63,
+      "same_category": true,
+      "bbox": [
+        0.0,
+        226.88,
+        259.41,
+        499.2
+      ],
+      "iou_with_gt": 0.0069,
+      "high_overlap": false,
+      "iou_with_pred": 0.3322
+    },
+    "geometry": {
+      "area_ratio": 3.285,
+      "coverage": 1.0,
+      "precision": 0.304
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-high-coverage",
+    "slot": "display",
+    "review_group": "D"
+  },
+  {
+    "idx": 179,
+    "image_id": 220037,
+    "ref_id": 6941,
+    "sent_id": 5009,
+    "expression": "empty table space at right of woman",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000220037.jpg",
+    "width": 640,
+    "height": 480,
+    "parse_status": "ok",
+    "iou": 0.1976,
+    "gt_bbox": [
+      370.91,
+      190.31,
+      497.71000000000004,
+      335.98
+    ],
+    "pred_bbox": [
+      411.52,
+      272.15999999999997,
+      602.24,
+      327.84000000000003
+    ],
+    "n_candidates": 8,
+    "n_distractors": 8,
+    "max_dist_iou": 0.2254,
+    "distractor": {
+      "ann_id": 2224011,
+      "category_id": 63,
+      "same_category": false,
+      "bbox": [
+        373.33,
+        187.26,
+        526.22,
+        344.89
+      ],
+      "iou_with_gt": 0.741,
+      "high_overlap": false,
+      "iou_with_pred": 0.2254
+    },
+    "geometry": {
+      "area_ratio": 0.575,
+      "coverage": 0.26,
+      "precision": 0.452
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-low-coverage",
+    "slot": "display",
+    "review_group": "D"
+  },
+  {
+    "idx": 1966,
+    "image_id": 127214,
+    "ref_id": 23180,
+    "sent_id": 47319,
+    "expression": "Elephant in rear of procession.",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000127214.jpg",
+    "width": 427,
+    "height": 640,
+    "parse_status": "ok",
+    "iou": 0.0,
+    "gt_bbox": [
+      326.88,
+      256.09,
+      427.0,
+      430.59
+    ],
+    "pred_bbox": [
+      87.535,
+      275.2,
+      318.115,
+      499.20000000000005
+    ],
+    "n_candidates": 2,
+    "n_distractors": 2,
+    "max_dist_iou": 0.3779,
+    "distractor": {
+      "ann_id": 585447,
+      "category_id": 22,
+      "same_category": true,
+      "bbox": [
+        0.0,
+        229.49,
+        275.61,
+        599.43
+      ],
+      "iou_with_gt": 0.0,
+      "high_overlap": false,
+      "iou_with_pred": 0.3779
+    },
+    "geometry": {
+      "area_ratio": 2.956,
+      "coverage": 0.0,
+      "precision": 0.0
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-low-coverage",
+    "slot": "display",
+    "review_group": "D"
+  },
+  {
+    "idx": 4514,
+    "image_id": 39288,
+    "ref_id": 46298,
+    "sent_id": 23939,
+    "expression": "The bananas in the back .",
+    "image_path": "/farm/zyx/refcocog-umd/coco/train2014/COCO_train2014_000000039288.jpg",
+    "width": 500,
+    "height": 375,
+    "parse_status": "ok",
+    "iou": 0.3494,
+    "gt_bbox": [
+      221.28,
+      0.0,
+      390.3,
+      74.58
+    ],
+    "pred_bbox": [
+      292.5,
+      0.0,
+      492.0,
+      78.0
+    ],
+    "n_candidates": 1,
+    "n_distractors": 1,
+    "max_dist_iou": 0.4466,
+    "distractor": {
+      "ann_id": 1041486,
+      "category_id": 52,
+      "same_category": true,
+      "bbox": [
+        269.66,
+        1.69,
+        487.92,
+        151.69
+      ],
+      "iou_with_gt": 0.2406,
+      "high_overlap": false,
+      "iou_with_pred": 0.4466
+    },
+    "geometry": {
+      "area_ratio": 1.234,
+      "coverage": 0.579,
+      "precision": 0.469
+    },
+    "center_in_gt": false,
+    "bucket": "D",
+    "d_subgroup": "D-high-coverage",
+    "slot": "display",
+    "review_group": "D"
+  }
+]
