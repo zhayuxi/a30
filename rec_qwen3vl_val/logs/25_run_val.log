@@ -1,0 +1,31 @@
+[launch] 4 shards, batch=8, max_new_tokens=64, MAX_PIXELS=1048576
+[launch] shard 0 -> pid 3544723 (cuda:0)
+[launch] shard 1 -> pid 3544724 (cuda:1)
+[launch] shard 2 -> pid 3544725 (cuda:2)
+[launch] shard 3 -> pid 3544726 (cuda:3)
+[done] shard 0: 1224 条
+[done] shard 1: 1224 条
+[done] shard 2: 1224 条
+[done] shard 3: 1224 条
+[merge] 合并分片并计算指标
+{
+  "dataset": "RefCOCOg-UMD",
+  "split": "validation",
+  "total_samples": 4896,
+  "records": 4896,
+  "missing_records": 0,
+  "duplicates_dropped": 0,
+  "parsed_ok": 4775,
+  "parse_status_dist": {
+    "ok": 4775,
+    "unparsable": 121
+  },
+  "parse_fail_rate": 0.0247,
+  "acc_at_0.5": 0.8642,
+  "acc_at_0.5_on_parsed": 0.8861,
+  "mean_iou_parsed": 0.821,
+  "iou_threshold": 0.5
+}
+
+[done] /home/zyx/rec_qwen3vl_val/predictions.jsonl
+[done] /home/zyx/rec_qwen3vl_val/report.json  /home/zyx/rec_qwen3vl_val/report.md

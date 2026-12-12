@@ -1,0 +1,11 @@
+[info] 9 个分片 -> /farm/zyx/refcocog-umd
+[done] images-000.tar.zst: 新增 3178，跳过 0
+[done] images-001.tar.zst: 新增 3227，跳过 0
+[done] images-002.tar.zst: 新增 3201，跳过 0
+[done] images-003.tar.zst: 新增 3238，跳过 0
+[done] images-004.tar.zst: 新增 3205，跳过 0
+[done] images-005.tar.zst: 新增 3257，跳过 0
+[done] images-006.tar.zst: 新增 3193，跳过 0
+[done] images-007.tar.zst: 新增 3204，跳过 0
+[done] images-008.tar.zst: 新增 96，跳过 0
+[done] coco/train2014 共 25799 张图

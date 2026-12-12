@@ -1,0 +1,212 @@
+[
+  {
+    "idx": 0,
+    "image_id": 533220,
+    "ref_id": 5044,
+    "sent_id": 61,
+    "expression": "a bush of plant behind middle woman",
+    "raw_output": "```json\n[\n\t{\"bbox_2d\": [438, 67, 668, 357], \"label\": \"a bush of plant behind middle woman\"}\n]\n```",
+    "parse_status": "ok",
+    "pred_bbox_norm": [
+      438.0,
+      67.0,
+      668.0,
+      357.0
+    ],
+    "gt_bbox": [
+      285.04,
+      23.29,
+      424.78000000000003,
+      146.4
+    ],
+    "image_size": [
+      640,
+      427
+    ],
+    "visual_tokens": 260,
+    "latency_s": 1.97,
+    "pred_bbox": [
+      280.32,
+      28.609,
+      427.52000000000004,
+      152.439
+    ],
+    "iou": 0.8676,
+    "inside_image": true
+  },
+  {
+    "idx": 979,
+    "image_id": 241170,
+    "ref_id": 13900,
+    "sent_id": 23053,
+    "expression": "BOY LOOKING AWAY FROM CAMERA",
+    "raw_output": "```json\n[\n\t{\"bbox_2d\": [427, 398, 952, 1000], \"label\": \"BOY LOOKING AWAY FROM CAMERA\"}\n]\n```",
+    "parse_status": "ok",
+    "pred_bbox_norm": [
+      427.0,
+      398.0,
+      952.0,
+      1000.0
+    ],
+    "gt_bbox": [
+      259.34,
+      243.01,
+      580.8299999999999,
+      611.9200000000001
+    ],
+    "image_size": [
+      612,
+      612
+    ],
+    "visual_tokens": 361,
+    "latency_s": 1.4,
+    "pred_bbox": [
+      261.324,
+      243.57600000000002,
+      582.624,
+      612.0
+    ],
+    "iou": 0.9866,
+    "inside_image": true
+  },
+  {
+    "idx": 1958,
+    "image_id": 55226,
+    "ref_id": 23129,
+    "sent_id": 47188,
+    "expression": "The beige and brown duel recliner.",
+    "raw_output": "[557, 309, 995, 700]",
+    "parse_status": "ok",
+    "pred_bbox_norm": [
+      557.0,
+      309.0,
+      995.0,
+      700.0
+    ],
+    "gt_bbox": [
+      357.14,
+      146.79,
+      638.61,
+      342.4
+    ],
+    "image_size": [
+      640,
+      480
+    ],
+    "visual_tokens": 300,
+    "latency_s": 0.64,
+    "pred_bbox": [
+      356.48,
+      148.32,
+      636.8,
+      336.0
+    ],
+    "iou": 0.9512,
+    "inside_image": true
+  },
+  {
+    "idx": 2937,
+    "image_id": 70745,
+    "ref_id": 32021,
+    "sent_id": 70306,
+    "expression": "elephant pushing the stone",
+    "raw_output": "```json\n[\n\t{\"bbox_2d\": [138, 133, 570, 952], \"label\": \"elephant pushing the stone\"}\n]\n```",
+    "parse_status": "ok",
+    "pred_bbox_norm": [
+      138.0,
+      133.0,
+      570.0,
+      952.0
+    ],
+    "gt_bbox": [
+      90.05,
+      54.87,
+      363.1,
+      407.31
+    ],
+    "image_size": [
+      640,
+      427
+    ],
+    "visual_tokens": 260,
+    "latency_s": 1.27,
+    "pred_bbox": [
+      88.32000000000001,
+      56.791000000000004,
+      364.79999999999995,
+      406.50399999999996
+    ],
+    "iou": 0.98,
+    "inside_image": true
+  },
+  {
+    "idx": 3916,
+    "image_id": 524866,
+    "ref_id": 40447,
+    "sent_id": 92182,
+    "expression": "The red flip phone under the smartphone.",
+    "raw_output": "```json\n[\n\t{\"bbox_2d\": [286, 62, 632, 283], \"label\": \"The red flip phone under the smartphone.\"}\n]\n```",
+    "parse_status": "ok",
+    "pred_bbox_norm": [
+      286.0,
+      62.0,
+      632.0,
+      283.0
+    ],
+    "gt_bbox": [
+      184.75,
+      20.02,
+      403.18,
+      119.22
+    ],
+    "image_size": [
+      640,
+      405
+    ],
+    "visual_tokens": 260,
+    "latency_s": 1.32,
+    "pred_bbox": [
+      183.04,
+      25.11,
+      404.48,
+      114.615
+    ],
+    "iou": 0.8912,
+    "inside_image": true
+  },
+  {
+    "idx": 4895,
+    "image_id": 395432,
+    "ref_id": 49804,
+    "sent_id": 103913,
+    "expression": "A larger giraffe climbing up behind a smaller giraffe",
+    "raw_output": "```json\n[\n\t{\"bbox_2d\": [283, 155, 671, 988], \"label\": \"A larger giraffe climbing up behind a smaller giraffe\"}\n]\n```",
+    "parse_status": "ok",
+    "pred_bbox_norm": [
+      283.0,
+      155.0,
+      671.0,
+      988.0
+    ],
+    "gt_bbox": [
+      177.86,
+      67.14,
+      430.84000000000003,
+      419.56
+    ],
+    "image_size": [
+      640,
+      427
+    ],
+    "visual_tokens": 260,
+    "latency_s": 1.43,
+    "pred_bbox": [
+      181.11999999999998,
+      66.185,
+      429.44000000000005,
+      421.876
+    ],
+    "iou": 0.9727,
+    "inside_image": true
+  }
+]
