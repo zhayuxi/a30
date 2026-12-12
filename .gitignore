@@ -20,3 +20,15 @@ __pycache__/
 
 # 本地备份（不入库）
 .backup/
+
+# 本地实验环境与产物（不入库）
+miniforge3/
+miniforge3-installer.sh
+.conda/
+.modelscope/
+.condarc
+rec-qwen3vl/models/
+rec-qwen3vl/outputs/
+rec-qwen3vl/logs/
+rec-qwen3vl/data/
+
